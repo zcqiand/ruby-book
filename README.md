@@ -1,50 +1,52 @@
-# Ruby从入门到项目实践 - 代码清单
+# Ruby from Basics to Project Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-本书是一本面向零基础读者的 Ruby 与 Rails 实战入门书，采用《Python编程：从入门到实践》验证有效的「语言基础 + 递进项目」两段式结构，副题「语言基础 × 7 个递进项目」，带你从第一行代码走到独立做出可用的命令行工具、数据管理脚本与 Web 应用，收获可直接写进简历的作品集。
+## About This Book
 
-全书以 Ruby 3.3+ / Ruby 4.0 为版本基线，贴合 Ruby 官方主推方向。第一部分（第 1—20 章）系统讲透语言基础：开发环境搭建、变量与常量、字符串、数组与哈希、控制流、方法与闭包、正则表达式、文件操作与 IO、错误处理、类与对象、模块与 Mixin、元编程、单元测试与 Gem 管理；第二部分（第 21—40 章）以七个复杂度递进的完整项目落地：Todo CLI → 猜数字游戏 → 联系人管理 → Sinatra 博客 → Rails 社交应用 → 电商 API → 阿里云部署，覆盖从命令行工具到 Web 应用再到云端部署的完整链条。
+This is a hands-on Ruby and Rails introductory book for readers with zero programming background. It follows the proven two-stage structure of *Python Crash Course* — "language fundamentals + progressive projects" — and its subtitle is "Language Fundamentals × 7 Progressive Projects." It takes you from your first line of code to independently building usable command-line tools, data-management scripts, and web applications, leaving you with a portfolio you can put straight on your resume.
 
-本书适合零编程基础、想把 Ruby 当作第一门语言的初学者；有 Python、JavaScript、Java 等语言背景、想快速上手 Ruby/Rails 的开发者；想转 Web 开发却不知从何学起的学习者；以及对 Ruby 简洁语法与元编程感兴趣的爱好者。
+The book is based on the Ruby 3.3+ / Ruby 4.0 version baseline, aligned with the direction officially promoted by Ruby. Part 1 (Chapters 1-20) covers the language fundamentals systematically: setting up the development environment, variables and constants, strings, arrays and hashes, control flow, methods and closures, regular expressions, file operations and IO, error handling, classes and objects, modules and Mixin, metaprogramming, unit testing, and Gem management. Part 2 (Chapters 21-40) puts those fundamentals to work through seven complete projects of progressive complexity: Todo CLI → number-guessing game → contact manager → Sinatra blog → Rails social app → e-commerce API → Alibaba Cloud deployment, covering the full chain from command-line tools to web applications and on to cloud deployment.
 
-## 本书特点
+This book is for beginners with no programming background who want Ruby as their first language; developers with a background in Python, JavaScript, Java, or similar languages who want to get up to speed with Ruby/Rails quickly; learners who want to move into web development but don't know where to start; and enthusiasts interested in Ruby's clean syntax and metaprogramming.
 
-**第一，版本最新，体系完整。** 全书锁定 Ruby 3.3+ / Ruby 4.0 版本基线，覆盖从基础语法到 Web 开发与元编程的完整知识图谱，不停留在过时版本。
+## What Makes This Book Different
 
-**第二，递进项目驱动。** 七个递进项目从命令行工具到 Web 应用再到云端部署，难度逐级抬升、成就感持续兑现，读完带走的是可直接写进简历的作品集，告别「学完就忘」。
+**First, up-to-date versions and a complete system.** The book is pinned to the Ruby 3.3+ / Ruby 4.0 baseline and covers the full knowledge map from basic syntax to web development and metaprogramming — it does not stop at outdated versions.
 
-**第三，决策框架驱动。** Symbol vs String、include vs extend、块与 Proc——本书不只讲语法，更讲每种选择背后的工程理由，让读者在真实项目中做出合理判断。
+**Second, driven by progressive projects.** The seven progressive projects move from command-line tools to web applications to cloud deployment, with difficulty rising step by step and a steady payoff of accomplishment; what you take away is a portfolio you can put straight on your resume — no more "learn it and forget it."
 
-**第四，代码即文档。** 每个代码文件都对应书中明确标号的「代码清单 N-M」，文件名含章节编号与内容摘要，可在对应章节直接回溯上下文，可读性优先于表演性。
+**Third, driven by a decision framework.** Symbol vs String, include vs extend, blocks vs Proc — the book teaches not just syntax but the engineering rationale behind each choice, so readers can make sound judgments in real projects.
 
-## 案例仓库
+**Fourth, code as documentation.** Every code file corresponds to an explicitly numbered "代码清单 N-M" (Listing N-M) in the book; file names include the chapter number and a content summary, so you can trace back to the context directly in the matching chapter — readability over showmanship.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| [ruby-book](https://github.com/zcqiand/ruby-book) @ v1.0.0-20261002 | 基于 Ruby 3.3+ / Ruby 4.0 的全书代码清单仓，覆盖语言基础与七个递进项目（Todo CLI → 猜数字游戏 → 联系人管理 → Sinatra 博客 → Rails 社交应用 → 电商 API → 阿里云部署），清单即独立可运行脚本 |
+| [ruby-book](https://github.com/zcqiand/ruby-book) @ v1.0.0-20261002 | Code listing repository for the whole book, based on Ruby 3.3+ / Ruby 4.0, covering the language fundamentals and the seven progressive projects (Todo CLI → number-guessing game → contact manager → Sinatra blog → Rails social app → e-commerce API → Alibaba Cloud deployment); each listing is a standalone runnable script |
 
-> 配套代码仓库按「代码清单 N-M」规范命名，已冻结 tag，clone 后即可逐清单运行核对。
+> The companion code repository is named according to the "代码清单 N-M" (Listing N-M) convention, with a frozen tag; after cloning, you can run and verify each listing one by one.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings in the book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# 环境要求：Ruby 3.3+（本书版本基线 Ruby 3.3+ / Ruby 4.0）
+# Requirements: Ruby 3.3+ (the book's version baseline is Ruby 3.3+ / Ruby 4.0)
 ruby --version
-# 运行单个清单文件：清单即独立 Ruby 脚本，克隆本仓后可直接执行
+# Run a single listing file: each listing is a standalone Ruby script that can be executed directly after cloning this repository
 ruby src/代码清单2-1_*.rb
-# 项目实战章节（第 21—40 章）依赖第三方 Gem，进入对应项目目录先安装依赖
+# The project chapters (Chapters 21-40) depend on third-party Gems; enter the corresponding project directory and install dependencies first
 bundle install
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单40-*   # 第 1-40 章，共 528 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单40-*   # Chapters 1-40, 496 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
