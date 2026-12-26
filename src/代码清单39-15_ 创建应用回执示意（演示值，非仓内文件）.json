@@ -1,0 +1,14 @@
+{
+  "id": "d5a7c1b9-3e2f-4a8d-9c6b-1f0e2a4d7c8e",
+  "clientId": "acme-web",
+  "clientName": "艾克米工作台",
+  "grantTypes": "authorization_code,refresh_token",
+  "redirectUris": "https://acme.example.com/cb",
+  "scopes": "menus,profile",
+  "accessTokenValidity": 3600,
+  "refreshTokenValidity": 86400,
+  "autoApprove": false,
+  "status": 1,
+  "createdAt": "2026-10-03T15:05:00.000+08:00",
+  "updatedAt": "2026-10-03T15:05:00.000+08:00"
+}

@@ -1,0 +1,8 @@
+    put    '/receipts/:id/task', to: 'receipts#assign_task'
+    post   '/receipts/receiving/act', to: 'receipts#act_flow_receiving'
+    post   '/receipts/assigning/act', to: 'receipts#act_flow_assigning'
+    post   '/receipts/data-entry/act', to: 'receipts#act_flow_data_entry'
+    post   '/receipts/review/act', to: 'receipts#act_flow_review'
+    post   '/receipts/approve/act', to: 'receipts#act_flow_approve'
+    post   '/receipts/issuance/act', to: 'receipts#act_flow_issuance'
+    post   '/receipts/archived/act', to: 'receipts#act_flow_archived'

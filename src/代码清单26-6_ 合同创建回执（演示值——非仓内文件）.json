@@ -1,0 +1,23 @@
+{
+  "id": "C-7f3a9c2e-8b1d-4e5f-a6b7-c8d9e0f1a2b3",
+  "contractCode": "HT-2026-0001",
+  "clientUnit": "华城建设集团有限公司",
+  "projectName": "高新区三号厂房检测楼",
+  "projectLocation": null,
+  "constructionUnit": "华城建设集团有限公司",
+  "inspectionSpecialtyCode": null,
+  "buildingUnit": null,
+  "supervisorUnit": null,
+  "inspectionPerson": null,
+  "inspectionPhone": null,
+  "witnessUnit": "市工程质量检测中心",
+  "witness": "陈志明",
+  "witnessPhone": null,
+  "contactPerson": null,
+  "contactPhone": null,
+  "entrustedDate": "2026-09-28",
+  "status": "active",
+  "tenantId": "t-demo-001",
+  "createdAt": "2026-09-28T08:30:00+00:00",
+  "updatedAt": "2026-09-28T08:30:00+00:00"
+}

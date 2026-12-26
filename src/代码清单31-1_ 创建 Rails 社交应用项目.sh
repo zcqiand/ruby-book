@@ -1,1 +1,0 @@
-rails new social_app

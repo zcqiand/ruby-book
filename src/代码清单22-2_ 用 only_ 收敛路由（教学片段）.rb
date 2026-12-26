@@ -1,0 +1,1 @@
+resources :models, only: [:index, :create, :update, :destroy]

@@ -1,0 +1,10 @@
+[
+  {
+    "action": "submit",
+    "from": "receiving",
+    "to": "task_assignment",
+    "operator": "王检验",
+    "reason": "M03.F02 任务分配",
+    "at": "2026-09-29T09:12:00Z"
+  }
+]

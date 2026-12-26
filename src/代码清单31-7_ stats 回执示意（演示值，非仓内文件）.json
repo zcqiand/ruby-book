@@ -1,0 +1,16 @@
+{
+  "contractCount": 3,
+  "receiptCount": 27,
+  "sampleCount": 54,
+  "reportCountByStatus": { "draft": 8, "reviewing": 3, "issued": 16 },
+  "pendingTaskCount": 9,
+  "todayTestCount": 4,
+  "qualifiedRateByMaterial": {
+    "concrete": { "total": 12, "pass": 11, "rate": 0.917 },
+    "rebar": { "total": 9, "pass": 9, "rate": 1.0 },
+    "sand": { "total": 4, "pass": 3, "rate": 0.75 }
+  },
+  "reportOutputByStatus": { "generated": 18, "pending": 3, "issued": 16 },
+  "funnelByStage": { "pending_collect": 1, "received": 2, "testing": 3,
+                     "reporting": 2, "reviewing": 3, "issued": 16 }
+}

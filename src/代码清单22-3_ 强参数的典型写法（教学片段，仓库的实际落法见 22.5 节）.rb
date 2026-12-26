@@ -1,0 +1,1 @@
+params.require(:model).permit(:name, :code)

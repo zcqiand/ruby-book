@@ -139,7 +139,7 @@
     "title": "代码清单2-9: 常量定义与重复赋值警告",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 168,
+    "line": 170,
     "extracted_file": "src\\代码清单2-9_ 常量定义与重复赋值警告.rb",
     "source": null
   },
@@ -147,7 +147,7 @@
     "title": "代码清单2-10: 任意精度大整数运算",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 185,
+    "line": 187,
     "extracted_file": "src\\代码清单2-10_ 任意精度大整数运算.rb",
     "source": null
   },
@@ -155,7 +155,7 @@
     "title": "代码清单2-11: 整数的四种进制写法",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 192,
+    "line": 194,
     "extracted_file": "src\\代码清单2-11_ 整数的四种进制写法.rb",
     "source": null
   },
@@ -163,7 +163,7 @@
     "title": "代码清单2-12: 浮点数加法的精度陷阱",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 201,
+    "line": 203,
     "extracted_file": "src\\代码清单2-12_ 浮点数加法的精度陷阱.rb",
     "source": null
   },
@@ -171,7 +171,7 @@
     "title": "代码清单2-13: 四种变量作用域对比演示",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 217,
+    "line": 221,
     "extracted_file": "src\\代码清单2-13_ 四种变量作用域对比演示.rb",
     "source": null
   },
@@ -179,7 +179,7 @@
     "title": "代码清单2-14: 动态类型运行时演示",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 293,
+    "line": 297,
     "extracted_file": "src\\代码清单2-14_ 动态类型运行时演示.rb",
     "source": null
   },
@@ -187,7 +187,7 @@
     "title": "代码清单2-15: 整数与浮点数运算对比",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 344,
+    "line": 348,
     "extracted_file": "src\\代码清单2-15_ 整数与浮点数运算对比.rb",
     "source": null
   },
@@ -195,7 +195,7 @@
     "title": "代码清单2-16: 登录状态变量选型思考题",
     "lang": "ruby",
     "chapter_file": "chapter-002.md",
-    "line": 403,
+    "line": 407,
     "extracted_file": "src\\代码清单2-16_ 登录状态变量选型思考题.rb",
     "source": null
   },
@@ -251,7 +251,7 @@
     "title": "代码清单3-7: 换行制表符与路径转义示例",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 111,
+    "line": 113,
     "extracted_file": "src\\代码清单3-7_ 换行制表符与路径转义示例.rb",
     "source": null
   },
@@ -259,7 +259,7 @@
     "title": "代码清单3-8: 常用转义字符与 %q 原样输出",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 132,
+    "line": 134,
     "extracted_file": "src\\代码清单3-8_ 常用转义字符与 %q 原样输出.rb",
     "source": null
   },
@@ -267,7 +267,7 @@
     "title": "代码清单3-9: 大小写转换四种方法",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 160,
+    "line": 162,
     "extracted_file": "src\\代码清单3-9_ 大小写转换四种方法.rb",
     "source": null
   },
@@ -275,7 +275,7 @@
     "title": "代码清单3-10: 大小写转换与去空格联用",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 169,
+    "line": 171,
     "extracted_file": "src\\代码清单3-10_ 大小写转换与去空格联用.rb",
     "source": null
   },
@@ -283,7 +283,7 @@
     "title": "代码清单3-11: strip 去除首尾空白",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 186,
+    "line": 188,
     "extracted_file": "src\\代码清单3-11_ strip 去除首尾空白.rb",
     "source": null
   },
@@ -291,7 +291,7 @@
     "title": "代码清单3-12: 查找替换分割与重复",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 197,
+    "line": 199,
     "extracted_file": "src\\代码清单3-12_ 查找替换分割与重复.rb",
     "source": null
   },
@@ -299,7 +299,7 @@
     "title": "代码清单3-13: 判断 URL 前后缀与正则匹配",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 215,
+    "line": 217,
     "extracted_file": "src\\代码清单3-13_ 判断 URL 前后缀与正则匹配.rb",
     "source": null
   },
@@ -307,7 +307,7 @@
     "title": "代码清单3-14: sub 替换首个 gsub 全局替换",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 230,
+    "line": 232,
     "extracted_file": "src\\代码清单3-14_ sub 替换首个 gsub 全局替换.rb",
     "source": null
   },
@@ -315,7 +315,7 @@
     "title": "代码清单3-15: split 分割与 join 连接",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 244,
+    "line": 246,
     "extracted_file": "src\\代码清单3-15_ split 分割与 join 连接.rb",
     "source": null
   },
@@ -323,7 +323,7 @@
     "title": "代码清单3-16: 加号拼接与 << 追加对比",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 260,
+    "line": 262,
     "extracted_file": "src\\代码清单3-16_ 加号拼接与 __ 追加对比.rb",
     "source": null
   },
@@ -331,7 +331,7 @@
     "title": "代码清单3-17: 求长度与按范围截取子串",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 276,
+    "line": 278,
     "extracted_file": "src\\代码清单3-17_ 求长度与按范围截取子串.rb",
     "source": null
   },
@@ -339,7 +339,7 @@
     "title": "代码清单3-18: 中文字符的长度与字节数",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 285,
+    "line": 287,
     "extracted_file": "src\\代码清单3-18_ 中文字符的长度与字节数.rb",
     "source": null
   },
@@ -347,7 +347,7 @@
     "title": "代码清单3-19: 方法链清洗用户输入",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 312,
+    "line": 314,
     "extracted_file": "src\\代码清单3-19_ 方法链清洗用户输入.rb",
     "source": null
   },
@@ -355,7 +355,7 @@
     "title": "代码清单3-20: 多方法链式组合处理",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 327,
+    "line": 329,
     "extracted_file": "src\\代码清单3-20_ 多方法链式组合处理.rb",
     "source": null
   },
@@ -363,7 +363,7 @@
     "title": "代码清单3-21: 链式调用格式化电话号码",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 337,
+    "line": 339,
     "extracted_file": "src\\代码清单3-21_ 链式调用格式化电话号码.rb",
     "source": null
   },
@@ -371,7 +371,7 @@
     "title": "代码清单3-22: 注册用户名清洗与验证",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 361,
+    "line": 363,
     "extracted_file": "src\\代码清单3-22_ 注册用户名清洗与验证.rb",
     "source": null
   },
@@ -379,7 +379,7 @@
     "title": "代码清单3-23: 拼接格式化日志条目",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 381,
+    "line": 383,
     "extracted_file": "src\\代码清单3-23_ 拼接格式化日志条目.rb",
     "source": null
   },
@@ -387,7 +387,7 @@
     "title": "代码清单3-24: 判断扩展名并提取文件名",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 394,
+    "line": 396,
     "extracted_file": "src\\代码清单3-24_ 判断扩展名并提取文件名.rb",
     "source": null
   },
@@ -395,7 +395,7 @@
     "title": "代码清单3-25: 字符串转数字与进制转换",
     "lang": "ruby",
     "chapter_file": "chapter-003.md",
-    "line": 412,
+    "line": 414,
     "extracted_file": "src\\代码清单3-25_ 字符串转数字与进制转换.rb",
     "source": null
   },
@@ -515,7 +515,7 @@
     "title": "代码清单4-15: 运算符优先级求值顺序",
     "lang": "ruby",
     "chapter_file": "chapter-004.md",
-    "line": 291,
+    "line": 293,
     "extracted_file": "src\\代码清单4-15_ 运算符优先级求值顺序.rb",
     "source": null
   },
@@ -523,7 +523,7 @@
     "title": "代码清单4-16: 幂运算的右结合性",
     "lang": "ruby",
     "chapter_file": "chapter-004.md",
-    "line": 302,
+    "line": 304,
     "extracted_file": "src\\代码清单4-16_ 幂运算的右结合性.rb",
     "source": null
   },
@@ -531,7 +531,7 @@
     "title": "代码清单4-17: 一元负号与幂的优先级",
     "lang": "ruby",
     "chapter_file": "chapter-004.md",
-    "line": 311,
+    "line": 313,
     "extracted_file": "src\\代码清单4-17_ 一元负号与幂的优先级.rb",
     "source": null
   },
@@ -555,7 +555,7 @@
     "title": "代码清单5-3: 正负索引与切片访问",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 83,
+    "line": 85,
     "extracted_file": "src\\代码清单5-3_ 正负索引与切片访问.rb",
     "source": null
   },
@@ -563,7 +563,7 @@
     "title": "代码清单5-4: each 基础遍历数组",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 110,
+    "line": 112,
     "extracted_file": "src\\代码清单5-4_ each 基础遍历数组.rb",
     "source": null
   },
@@ -571,7 +571,7 @@
     "title": "代码清单5-5: each 变体与流程控制",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 123,
+    "line": 125,
     "extracted_file": "src\\代码清单5-5_ each 变体与流程控制.rb",
     "source": null
   },
@@ -579,7 +579,7 @@
     "title": "代码清单5-6: map 对每个元素做变换",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 159,
+    "line": 161,
     "extracted_file": "src\\代码清单5-6_ map 对每个元素做变换.rb",
     "source": null
   },
@@ -587,7 +587,7 @@
     "title": "代码清单5-7: select 筛选满足条件的元素",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 166,
+    "line": 168,
     "extracted_file": "src\\代码清单5-7_ select 筛选满足条件的元素.rb",
     "source": null
   },
@@ -595,7 +595,7 @@
     "title": "代码清单5-8: reject 排除满足条件元素",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 174,
+    "line": 176,
     "extracted_file": "src\\代码清单5-8_ reject 排除满足条件元素.rb",
     "source": null
   },
@@ -603,7 +603,7 @@
     "title": "代码清单5-9: find 返回首个匹配元素",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 181,
+    "line": 183,
     "extracted_file": "src\\代码清单5-9_ find 返回首个匹配元素.rb",
     "source": null
   },
@@ -611,7 +611,7 @@
     "title": "代码清单5-10: 枚举方法链式流水线",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 192,
+    "line": 194,
     "extracted_file": "src\\代码清单5-10_ 枚举方法链式流水线.rb",
     "source": null
   },
@@ -619,7 +619,7 @@
     "title": "代码清单5-11: 数据处理管道综合示例",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 208,
+    "line": 210,
     "extracted_file": "src\\代码清单5-11_ 数据处理管道综合示例.rb",
     "source": null
   },
@@ -627,7 +627,7 @@
     "title": "代码清单5-12: sort 与 sort_by 排序",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 254,
+    "line": 256,
     "extracted_file": "src\\代码清单5-12_ sort 与 sort_by 排序.rb",
     "source": null
   },
@@ -635,7 +635,7 @@
     "title": "代码清单5-13: 数组添加元素的多种方式",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 306,
+    "line": 308,
     "extracted_file": "src\\代码清单5-13_ 数组添加元素的多种方式.rb",
     "source": null
   },
@@ -643,7 +643,7 @@
     "title": "代码清单5-14: 数组删除元素与去重",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 322,
+    "line": 324,
     "extracted_file": "src\\代码清单5-14_ 数组删除元素与去重.rb",
     "source": null
   },
@@ -651,7 +651,7 @@
     "title": "代码清单5-15: 按索引修改数组元素",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 343,
+    "line": 345,
     "extracted_file": "src\\代码清单5-15_ 按索引修改数组元素.rb",
     "source": null
   },
@@ -659,7 +659,7 @@
     "title": "代码清单5-16: 查询包含索引与计数",
     "lang": "ruby",
     "chapter_file": "chapter-005.md",
-    "line": 355,
+    "line": 357,
     "extracted_file": "src\\代码清单5-16_ 查询包含索引与计数.rb",
     "source": null
   },
@@ -667,7 +667,7 @@
     "title": "代码清单5-17: 运行 Ruby 代码的三种方式",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 378,
+    "line": 380,
     "extracted_file": "src\\代码清单5-17_ 运行 Ruby 代码的三种方式.sh",
     "source": null
   },
@@ -1307,7 +1307,7 @@
     "title": "代码清单10-8: 用数组存储多个Proc并批量应用",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 176,
+    "line": 178,
     "extracted_file": "src\\代码清单10-8_ 用数组存储多个Proc并批量应用.rb",
     "source": null
   },
@@ -1315,7 +1315,7 @@
     "title": "代码清单10-9: lambda与箭头语法创建Lambda",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 202,
+    "line": 204,
     "extracted_file": "src\\代码清单10-9_ lambda与箭头语法创建Lambda.rb",
     "source": null
   },
@@ -1323,7 +1323,7 @@
     "title": "代码清单10-10: Proc与Lambda参数个数检查差异",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 219,
+    "line": 221,
     "extracted_file": "src\\代码清单10-10_ Proc与Lambda参数个数检查差异.rb",
     "source": null
   },
@@ -1331,7 +1331,7 @@
     "title": "代码清单10-11: Proc与Lambda的return行为差异",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 236,
+    "line": 238,
     "extracted_file": "src\\代码清单10-11_ Proc与Lambda的return行为差异.rb",
     "source": null
   },
@@ -1339,7 +1339,7 @@
     "title": "代码清单10-12: 闭包捕获变量实现计数器",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 271,
+    "line": 273,
     "extracted_file": "src\\代码清单10-12_ 闭包捕获变量实现计数器.rb",
     "source": null
   },
@@ -1347,7 +1347,7 @@
     "title": "代码清单10-13: 闭包实现多级别日志函数",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 287,
+    "line": 289,
     "extracted_file": "src\\代码清单10-13_ 闭包实现多级别日志函数.rb",
     "source": null
   },
@@ -1355,7 +1355,7 @@
     "title": "代码清单10-14: 用&block显式接收并调用块",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 308,
+    "line": 310,
     "extracted_file": "src\\代码清单10-14_ 用&block显式接收并调用块.rb",
     "source": null
   },
@@ -1363,7 +1363,7 @@
     "title": "代码清单10-15: 块的显式转发与多次调用",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 324,
+    "line": 326,
     "extracted_file": "src\\代码清单10-15_ 块的显式转发与多次调用.rb",
     "source": null
   },
@@ -1371,7 +1371,7 @@
     "title": "代码清单10-16: Rails模型回调中的块应用",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 356,
+    "line": 358,
     "extracted_file": "src\\代码清单10-16_ Rails模型回调中的块应用.rb",
     "source": null
   },
@@ -1379,7 +1379,7 @@
     "title": "代码清单10-17: 基于块的map、select、reduce迭代",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 374,
+    "line": 376,
     "extracted_file": "src\\代码清单10-17_ 基于块的map、select、reduce迭代.rb",
     "source": null
   },
@@ -1387,7 +1387,7 @@
     "title": "代码清单10-18: 高阶函数实现函数组合",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 391,
+    "line": 393,
     "extracted_file": "src\\代码清单10-18_ 高阶函数实现函数组合.rb",
     "source": null
   },
@@ -1395,7 +1395,7 @@
     "title": "代码清单10-19: 第10章完整可运行示例汇编",
     "lang": "ruby",
     "chapter_file": "chapter-010.md",
-    "line": 418,
+    "line": 420,
     "extracted_file": "src\\代码清单10-19_ 第10章完整可运行示例汇编.rb",
     "source": null
   },
@@ -1963,7 +1963,7 @@
     "title": "代码清单17-7: 三种混入方式查找链对比",
     "lang": "ruby",
     "chapter_file": "chapter-017.md",
-    "line": 301,
+    "line": 303,
     "extracted_file": "src\\代码清单17-7_ 三种混入方式查找链对比.rb",
     "source": null
   },
@@ -2075,7 +2075,7 @@
     "title": "代码清单19-1: describe与it描述测试场景",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 52,
+    "line": 54,
     "extracted_file": "src\\代码清单19-1_ describe与it描述测试场景.rb",
     "source": null
   },
@@ -2083,7 +2083,7 @@
     "title": "代码清单19-2: Minitest Spec风格完整示例",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 74,
+    "line": 76,
     "extracted_file": "src\\代码清单19-2_ Minitest Spec风格完整示例.rb",
     "source": null
   },
@@ -2091,7 +2091,7 @@
     "title": "代码清单19-3: 运行Spec风格测试文件",
     "lang": "bash",
     "chapter_file": "chapter-019.md",
-    "line": 186,
+    "line": 188,
     "extracted_file": "src\\代码清单19-3_ 运行Spec风格测试文件.sh",
     "source": null
   },
@@ -2099,7 +2099,7 @@
     "title": "代码清单19-4: 断言方法完整用法演示",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 227,
+    "line": 231,
     "extracted_file": "src\\代码清单19-4_ 断言方法完整用法演示.rb",
     "source": null
   },
@@ -2107,7 +2107,7 @@
     "title": "代码清单19-5: 运行断言方法测试文件",
     "lang": "bash",
     "chapter_file": "chapter-019.md",
-    "line": 311,
+    "line": 315,
     "extracted_file": "src\\代码清单19-5_ 运行断言方法测试文件.sh",
     "source": null
   },
@@ -2115,7 +2115,7 @@
     "title": "代码清单19-6: before与after钩子用法",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 333,
+    "line": 337,
     "extracted_file": "src\\代码清单19-6_ before与after钩子用法.rb",
     "source": null
   },
@@ -2123,7 +2123,7 @@
     "title": "代码清单19-7: TDD红绿重构实现阶乘",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 391,
+    "line": 397,
     "extracted_file": "src\\代码清单19-7_ TDD红绿重构实现阶乘.rb",
     "source": null
   },
@@ -2131,7 +2131,7 @@
     "title": "代码清单19-8: 运行TDD阶乘测试文件",
     "lang": "bash",
     "chapter_file": "chapter-019.md",
-    "line": 502,
+    "line": 508,
     "extracted_file": "src\\代码清单19-8_ 运行TDD阶乘测试文件.sh",
     "source": null
   },
@@ -2139,7 +2139,7 @@
     "title": "代码清单19-9: StringHelper综合测试示例",
     "lang": "ruby",
     "chapter_file": "chapter-019.md",
-    "line": 524,
+    "line": 530,
     "extracted_file": "src\\代码清单19-9_ StringHelper综合测试示例.rb",
     "source": null
   },
@@ -2147,7 +2147,7 @@
     "title": "代码清单19-10: 运行StringHelper测试文件",
     "lang": "bash",
     "chapter_file": "chapter-019.md",
-    "line": 624,
+    "line": 630,
     "extracted_file": "src\\代码清单19-10_ 运行StringHelper测试文件.sh",
     "source": null
   },
@@ -2211,7 +2211,7 @@
     "title": "代码清单20-8: 悲观版本约束写法对比",
     "lang": "ruby",
     "chapter_file": "chapter-020.md",
-    "line": 257,
+    "line": 259,
     "extracted_file": "src\\代码清单20-8_ 悲观版本约束写法对比.rb",
     "source": null
   },
@@ -2219,7 +2219,7 @@
     "title": "代码清单20-9: bundle gem创建Gem骨架",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 295,
+    "line": 297,
     "extracted_file": "src\\代码清单20-9_ bundle gem创建Gem骨架.sh",
     "source": null
   },
@@ -2227,7 +2227,7 @@
     "title": "代码清单20-10: gemspec元数据文件编写",
     "lang": "ruby",
     "chapter_file": "chapter-020.md",
-    "line": 328,
+    "line": 330,
     "extracted_file": "src\\代码清单20-10_ gemspec元数据文件编写.rb",
     "source": null
   },
@@ -2235,7 +2235,7 @@
     "title": "代码清单20-11: Gem功能代码Greeter实现",
     "lang": "ruby",
     "chapter_file": "chapter-020.md",
-    "line": 386,
+    "line": 388,
     "extracted_file": "src\\代码清单20-11_ Gem功能代码Greeter实现.rb",
     "source": null
   },
@@ -2243,7 +2243,7 @@
     "title": "代码清单20-12: gem build构建Gem包",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 417,
+    "line": 419,
     "extracted_file": "src\\代码清单20-12_ gem build构建Gem包.sh",
     "source": null
   },
@@ -2251,7 +2251,7 @@
     "title": "代码清单20-13: 本地安装测试Gem包",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 432,
+    "line": 434,
     "extracted_file": "src\\代码清单20-13_ 本地安装测试Gem包.sh",
     "source": null
   },
@@ -2259,7 +2259,7 @@
     "title": "代码清单20-14: gem push发布到RubyGems",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 453,
+    "line": 455,
     "extracted_file": "src\\代码清单20-14_ gem push发布到RubyGems.sh",
     "source": null
   },
@@ -2267,7 +2267,7 @@
     "title": "代码清单20-15: 在Gemfile中引用已发布Gem",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 471,
+    "line": 473,
     "extracted_file": "src\\代码清单20-15_ 在Gemfile中引用已发布Gem.sh",
     "source": null
   },
@@ -2275,7 +2275,7 @@
     "title": "代码清单20-16: 更新版本号并重新发布",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 485,
+    "line": 487,
     "extracted_file": "src\\代码清单20-16_ 更新版本号并重新发布.sh",
     "source": null
   },
@@ -2283,7 +2283,7 @@
     "title": "代码清单20-17: 依赖冲突场景演示",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 514,
+    "line": 516,
     "extracted_file": "src\\代码清单20-17_ 依赖冲突场景演示.sh",
     "source": null
   },
@@ -2291,7 +2291,7 @@
     "title": "代码清单20-18: bundle update更新Gem",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 531,
+    "line": 533,
     "extracted_file": "src\\代码清单20-18_ bundle update更新Gem.sh",
     "source": null
   },
@@ -2299,1928 +2299,1672 @@
     "title": "代码清单20-19: 依赖树诊断工具用法",
     "lang": "bash",
     "chapter_file": "chapter-020.md",
-    "line": 564,
+    "line": 566,
     "extracted_file": "src\\代码清单20-19_ 依赖树诊断工具用法.sh",
     "source": null
   },
   {
-    "title": "代码清单21-1: 添加任务的命令行调用",
+    "title": "代码清单21-1: 集中式路由表（型号列表相关行）",
+    "lang": "ruby",
+    "chapter_file": "chapter-021.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单21-1_ 集中式路由表（型号列表相关行）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单21-2: 型号列表动作（第 28—32 行）",
+    "lang": "ruby",
+    "chapter_file": "chapter-021.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单21-2_ 型号列表动作（第 28—32 行）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/catalog_controller.rb"
+  },
+  {
+    "title": "代码清单21-3: 列表渲染助手（第 94—99 行）",
+    "lang": "ruby",
+    "chapter_file": "chapter-021.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单21-3_ 列表渲染助手（第 94—99 行）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/catalog_controller.rb"
+  },
+  {
+    "title": "代码清单21-4: 本地跑通教学子集的四步命令",
     "lang": "bash",
     "chapter_file": "chapter-021.md",
-    "line": 31,
-    "extracted_file": "src\\代码清单21-1_ 添加任务的命令行调用.sh",
+    "line": 158,
+    "extracted_file": "src\\代码清单21-4_ 本地跑通教学子集的四步命令.sh",
     "source": null
   },
   {
-    "title": "代码清单21-2: 列出已完成任务的命令",
+    "title": "代码清单21-5: 换取令牌并请求型号列表",
     "lang": "bash",
     "chapter_file": "chapter-021.md",
-    "line": 45,
-    "extracted_file": "src\\代码清单21-2_ 列出已完成任务的命令.sh",
+    "line": 188,
+    "extracted_file": "src\\代码清单21-5_ 换取令牌并请求型号列表.sh",
     "source": null
   },
   {
-    "title": "代码清单21-3: 删除任务的命令演示",
-    "lang": "bash",
-    "chapter_file": "chapter-021.md",
-    "line": 56,
-    "extracted_file": "src\\代码清单21-3_ 删除任务的命令演示.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单21-4: ARGV接收命令行参数演示",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 68,
-    "extracted_file": "src\\代码清单21-4_ ARGV接收命令行参数演示.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-5: 手写条件判断解析-n选项",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 94,
-    "extracted_file": "src\\代码清单21-5_ 手写条件判断解析-n选项.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-6: OptionParser解析选项实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 105,
-    "extracted_file": "src\\代码清单21-6_ OptionParser解析选项实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-7: OptionParser多选项解析示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 127,
-    "extracted_file": "src\\代码清单21-7_ OptionParser多选项解析示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-8: OptionParser示例运行命令",
-    "lang": "bash",
-    "chapter_file": "chapter-021.md",
-    "line": 173,
-    "extracted_file": "src\\代码清单21-8_ OptionParser示例运行命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单21-9: if-else命令分支处理",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 199,
-    "extracted_file": "src\\代码清单21-9_ if-else命令分支处理.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-10: case命令分支处理",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 222,
-    "extracted_file": "src\\代码清单21-10_ case命令分支处理.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-11: 哈希分发命令路由模式",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 243,
-    "extracted_file": "src\\代码清单21-11_ 哈希分发命令路由模式.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-12: TodoCLI类封装命令注册",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 310,
-    "extracted_file": "src\\代码清单21-12_ TodoCLI类封装命令注册.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-13: TodoCLI完整骨架程序",
-    "lang": "ruby",
-    "chapter_file": "chapter-021.md",
-    "line": 342,
-    "extracted_file": "src\\代码清单21-13_ TodoCLI完整骨架程序.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单21-14: 骨架程序运行命令",
-    "lang": "bash",
-    "chapter_file": "chapter-021.md",
-    "line": 504,
-    "extracted_file": "src\\代码清单21-14_ 骨架程序运行命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单22-1: Task类定义任务模型",
+    "title": "代码清单22-1: resources 声明（教学片段，任何 Rails 项目的 config/routes.rb 里可验证）",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
-    "line": 27,
-    "extracted_file": "src\\代码清单22-1_ Task类定义任务模型.rb",
+    "line": 30,
+    "extracted_file": "src\\代码清单22-1_ resources 声明（教学片段，任何 Rails 项目的 config_routes.rb 里可验证）.rb",
     "source": null
   },
   {
-    "title": "代码清单22-2: 创建并使用Task实例",
+    "title": "代码清单22-2: 用 only: 收敛路由（教学片段）",
+    "lang": "ruby",
+    "chapter_file": "chapter-022.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单22-2_ 用 only_ 收敛路由（教学片段）.rb",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: 强参数的典型写法（教学片段，仓库的实际落法见 22.5 节）",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
     "line": 80,
-    "extracted_file": "src\\代码清单22-2_ 创建并使用Task实例.rb",
+    "extracted_file": "src\\代码清单22-3_ 强参数的典型写法（教学片段，仓库的实际落法见 22.5 节）.rb",
     "source": null
   },
   {
-    "title": "代码清单22-3: 哈希加数组的任务存储结构",
+    "title": "代码清单22-4: catalog 段的手写路由（第 16、42—58 行）",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
-    "line": 114,
-    "extracted_file": "src\\代码清单22-3_ 哈希加数组的任务存储结构.rb",
-    "source": null
+    "line": 98,
+    "extracted_file": "src\\代码清单22-4_ catalog 段的手写路由（第 16、42—58 行）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
   },
   {
-    "title": "代码清单22-4: 纯数组与哈希查找性能对比",
+    "title": "代码清单22-5: 创建/更新/删除型号的三个动作",
+    "lang": "ruby",
+    "chapter_file": "chapter-022.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单22-5_ 创建_更新_删除型号的三个动作.rb",
+    "source": "code/lab-management-system-rails/app/controllers/catalog_controller.rb"
+  },
+  {
+    "title": "代码清单22-6: 三个动作共用的转接（第 101—114 行）",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
     "line": 142,
-    "extracted_file": "src\\代码清单22-4_ 纯数组与哈希查找性能对比.rb",
-    "source": null
+    "extracted_file": "src\\代码清单22-6_ 三个动作共用的转接（第 101—114 行）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/catalog_controller.rb"
   },
   {
-    "title": "代码清单22-5: 新增任务add方法实现",
+    "title": "代码清单22-7: 服务对象承接创建/更新/删除",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
-    "line": 177,
-    "extracted_file": "src\\代码清单22-5_ 新增任务add方法实现.rb",
-    "source": null
+    "line": 163,
+    "extracted_file": "src\\代码清单22-7_ 服务对象承接创建_更新_删除.rb",
+    "source": "code/lab-management-system-rails/app/services/catalog/catalog_service.rb"
   },
   {
-    "title": "代码清单22-6: 列出任务list方法实现",
+    "title": "代码清单22-8: 字段白名单与部分更新",
     "lang": "ruby",
     "chapter_file": "chapter-022.md",
-    "line": 203,
-    "extracted_file": "src\\代码清单22-6_ 列出任务list方法实现.rb",
-    "source": null
+    "line": 186,
+    "extracted_file": "src\\代码清单22-8_ 字段白名单与部分更新.rb",
+    "source": "code/lab-management-system-rails/app/services/catalog/catalog_service.rb"
   },
   {
-    "title": "代码清单22-7: 标记任务完成done方法实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-022.md",
-    "line": 237,
-    "extracted_file": "src\\代码清单22-7_ 标记任务完成done方法实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单22-8: 删除任务delete方法实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-022.md",
-    "line": 265,
-    "extracted_file": "src\\代码清单22-8_ 删除任务delete方法实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单22-9: TaskManager完整类实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-022.md",
-    "line": 298,
-    "extracted_file": "src\\代码清单22-9_ TaskManager完整类实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单22-10: TodoCLI完整可运行程序",
-    "lang": "ruby",
-    "chapter_file": "chapter-022.md",
-    "line": 387,
-    "extracted_file": "src\\代码清单22-10_ TodoCLI完整可运行程序.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单22-11: TodoCLI使用示例命令",
+    "title": "代码清单22-9: 创建型号",
     "lang": "bash",
     "chapter_file": "chapter-022.md",
-    "line": 574,
-    "extracted_file": "src\\代码清单22-11_ TodoCLI使用示例命令.sh",
+    "line": 214,
+    "extracted_file": "src\\代码清单22-9_ 创建型号.sh",
     "source": null
   },
   {
-    "title": "代码清单23-1: 任务数据的JSON格式示例",
-    "lang": "json",
-    "chapter_file": "chapter-023.md",
-    "line": 36,
-    "extracted_file": "src\\代码清单23-1_ 任务数据的JSON格式示例.json",
+    "title": "代码清单22-10: 更新与删除型号",
+    "lang": "bash",
+    "chapter_file": "chapter-022.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单22-10_ 更新与删除型号.sh",
     "source": null
   },
   {
-    "title": "代码清单23-2: Ruby对象与JSON相互转换",
+    "title": "代码清单23-1: 规格字典的四个动作（第 51—68 行）",
     "lang": "ruby",
     "chapter_file": "chapter-023.md",
-    "line": 49,
-    "extracted_file": "src\\代码清单23-2_ Ruby对象与JSON相互转换.rb",
-    "source": null
+    "line": 26,
+    "extracted_file": "src\\代码清单23-1_ 规格字典的四个动作（第 51—68 行）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/catalog_controller.rb"
   },
   {
-    "title": "代码清单23-3: JSON格式化输出示例",
+    "title": "代码清单23-2: 把异常翻译成回执（application_controller.rb，节选）",
     "lang": "ruby",
     "chapter_file": "chapter-023.md",
-    "line": 64,
-    "extracted_file": "src\\代码清单23-3_ JSON格式化输出示例.rb",
-    "source": null
+    "line": 56,
+    "extracted_file": "src\\代码清单23-2_ 把异常翻译成回执（application_controller.rb，节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/application_controller.rb"
   },
   {
-    "title": "代码清单23-4: 格式化后的JSON输出结果",
-    "lang": "json",
-    "chapter_file": "chapter-023.md",
-    "line": 70,
-    "extracted_file": "src\\代码清单23-4_ 格式化后的JSON输出结果.json",
-    "source": null
-  },
-  {
-    "title": "代码清单23-5: File.join跨平台路径拼接",
+    "title": "代码清单23-3: 约束异常组：统一翻译成 400（第 36—39 行，上方评审注释从略）",
     "lang": "ruby",
     "chapter_file": "chapter-023.md",
-    "line": 106,
-    "extracted_file": "src\\代码清单23-5_ File.join跨平台路径拼接.rb",
+    "line": 84,
+    "extracted_file": "src\\代码清单23-3_ 约束异常组：统一翻译成 400（第 36—39 行，上方评审注释从略）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/application_controller.rb"
+  },
+  {
+    "title": "代码清单23-4: 模型层校验的对照写法（教学片段——Rails 惯用法，本仓 catalog 模型未采用）",
+    "lang": "ruby",
+    "chapter_file": "chapter-023.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单23-4_ 模型层校验的对照写法（教学片段——Rails 惯用法，本仓 catalog 模型未采用）.rb",
     "source": null
   },
   {
-    "title": "代码清单23-6: 定义数据目录与文件路径",
-    "lang": "ruby",
+    "title": "代码清单23-5: 六发请求：校验与错误回执验收",
+    "lang": "bash",
     "chapter_file": "chapter-023.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单23-5_ 六发请求：校验与错误回执验收.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: 专业与对象两组字典动作",
+    "lang": "ruby",
+    "chapter_file": "chapter-024.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单24-1_ 专业与对象两组字典动作.rb",
+    "source": "code/lab-management-system-rails/app/controllers/inspection_dictionary_controller.rb"
+  },
+  {
+    "title": "代码清单24-2: 教科书写法：中间表迁移与 has_many :through 声明（教学片段——Rails 通用惯用法，非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-024.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单24-2_ 教科书写法：中间表迁移与 has_many _through 声明（教学片段——Rails 通用惯用法，非仓内文件）.rb",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: 中间模型 InspectionObjectStandard（文件头注释从略）",
+    "lang": "ruby",
+    "chapter_file": "chapter-024.md",
     "line": 114,
-    "extracted_file": "src\\代码清单23-6_ 定义数据目录与文件路径.rb",
-    "source": null
+    "extracted_file": "src\\代码清单24-3_ 中间模型 InspectionObjectStandard（文件头注释从略）.rb",
+    "source": "code/lab-management-system-rails/app/models/inspection_object_standard.rb"
   },
   {
-    "title": "代码清单23-7: 文件存在性检查与容错读取",
+    "title": "代码清单24-4: 对象↔标准的三条 junction 路由（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-023.md",
-    "line": 125,
-    "extracted_file": "src\\代码清单23-7_ 文件存在性检查与容错读取.rb",
-    "source": null
+    "chapter_file": "chapter-024.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单24-4_ 对象↔标准的三条 junction 路由（节选）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
   },
   {
-    "title": "代码清单23-8: TodoCLI持久化完整实现",
+    "title": "代码清单24-5: concern 里的三个 junction 动作（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-023.md",
+    "chapter_file": "chapter-024.md",
     "line": 141,
-    "extracted_file": "src\\代码清单23-8_ TodoCLI持久化完整实现.rb",
-    "source": null
+    "extracted_file": "src\\代码清单24-5_ concern 里的三个 junction 动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/concerns/inspection_dictionary_links.rb"
   },
   {
-    "title": "代码清单23-9: 完整程序运行命令",
+    "title": "代码清单24-6: service 主战场：link/unlink/列表三方法（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-024.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单24-6_ service 主战场：link_unlink_列表三方法（节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/inspection_dictionary/inspection_junction_service.rb"
+  },
+  {
+    "title": "代码清单24-7: 共享小件：参数闸与 upsert（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-024.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单24-7_ 共享小件：参数闸与 upsert（节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/inspection_dictionary/junction_helpers.rb"
+  },
+  {
+    "title": "代码清单24-8: 三条字典数据，关系的建立、校验、查询、拆除",
     "lang": "bash",
-    "chapter_file": "chapter-023.md",
-    "line": 463,
-    "extracted_file": "src\\代码清单23-9_ 完整程序运行命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单23-10: 程序运行预期输出演示",
-    "lang": "bash",
-    "chapter_file": "chapter-023.md",
-    "line": 481,
-    "extracted_file": "src\\代码清单23-10_ 程序运行预期输出演示.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单23-11: 重启后数据持久化验证",
-    "lang": "bash",
-    "chapter_file": "chapter-023.md",
-    "line": 523,
-    "extracted_file": "src\\代码清单23-11_ 重启后数据持久化验证.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单24-1: 双层while循环break演示",
-    "lang": "ruby",
     "chapter_file": "chapter-024.md",
-    "line": 116,
-    "extracted_file": "src\\代码清单24-1_ 双层while循环break演示.rb",
+    "line": 227,
+    "extracted_file": "src\\代码清单24-8_ 三条字典数据，关系的建立、校验、查询、拆除.sh",
     "source": null
   },
   {
-    "title": "代码清单24-2: 猜数字游戏单局版实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 154,
-    "extracted_file": "src\\代码清单24-2_ 猜数字游戏单局版实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-3: 猜数字游戏完整版实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 208,
-    "extracted_file": "src\\代码清单24-3_ 猜数字游戏完整版实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-4: Random.rand生成随机数",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 322,
-    "extracted_file": "src\\代码清单24-4_ Random.rand生成随机数.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-5: 读取用户输入三步合一",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 337,
-    "extracted_file": "src\\代码清单24-5_ 读取用户输入三步合一.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-6: case-when多条件分支写法",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 347,
-    "extracted_file": "src\\代码清单24-6_ case-when多条件分支写法.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-7: downcase统一输入大小写",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 363,
-    "extracted_file": "src\\代码清单24-7_ downcase统一输入大小写.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-8: 正则校验非数字输入",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 429,
-    "extracted_file": "src\\代码清单24-8_ 正则校验非数字输入.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单24-9: 校验猜测数字范围",
-    "lang": "ruby",
-    "chapter_file": "chapter-024.md",
-    "line": 445,
-    "extracted_file": "src\\代码清单24-9_ 校验猜测数字范围.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单25-1: 哈希存储联系人方案",
+    "title": "代码清单25-1: 参数字典四动作",
     "lang": "ruby",
     "chapter_file": "chapter-025.md",
-    "line": 68,
-    "extracted_file": "src\\代码清单25-1_ 哈希存储联系人方案.rb",
+    "line": 24,
+    "extracted_file": "src\\代码清单25-1_ 参数字典四动作.rb",
+    "source": "code/lab-management-system-rails/app/controllers/inspection_dictionary_controller.rb"
+  },
+  {
+    "title": "代码清单25-2: 标准↔参数 junction 三方法",
+    "lang": "ruby",
+    "chapter_file": "chapter-025.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单25-2_ 标准↔参数 junction 三方法.rb",
+    "source": "code/lab-management-system-rails/app/services/inspection_dictionary/inspection_junction_service.rb"
+  },
+  {
+    "title": "代码清单25-3: 被否掉的方案甲：界面配置塞进参数表（教学片段——Rails 迁移惯用法示意，非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-025.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单25-3_ 被否掉的方案甲：界面配置塞进参数表（教学片段——Rails 迁移惯用法示意，非仓内文件）.rb",
     "source": null
   },
   {
-    "title": "代码清单25-2: Contact类定义联系人模型",
+    "title": "代码清单25-4: param-interfaces 路由段（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-025.md",
     "line": 113,
-    "extracted_file": "src\\代码清单25-2_ Contact类定义联系人模型.rb",
-    "source": null
+    "extracted_file": "src\\代码清单25-4_ param-interfaces 路由段（节选）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
   },
   {
-    "title": "代码清单25-3: 创建并使用Contact实例",
+    "title": "代码清单25-5: 参数界面五个 CRUD 动作",
     "lang": "ruby",
     "chapter_file": "chapter-025.md",
-    "line": 171,
-    "extracted_file": "src\\代码清单25-3_ 创建并使用Contact实例.rb",
-    "source": null
+    "line": 127,
+    "extracted_file": "src\\代码清单25-5_ 参数界面五个 CRUD 动作.rb",
+    "source": "code/lab-management-system-rails/app/controllers/param_interfaces_controller.rb"
   },
   {
-    "title": "代码清单25-4: ContactManager管理器框架",
+    "title": "代码清单25-6: 参数↔界面 junction 三方法",
     "lang": "ruby",
     "chapter_file": "chapter-025.md",
-    "line": 230,
-    "extracted_file": "src\\代码清单25-4_ ContactManager管理器框架.rb",
-    "source": null
+    "line": 170,
+    "extracted_file": "src\\代码清单25-6_ 参数↔界面 junction 三方法.rb",
+    "source": "code/lab-management-system-rails/app/services/inspection_dictionary/param_interface_junctions.rb"
   },
   {
-    "title": "代码清单25-5: 联系人JSON保存与加载",
-    "lang": "ruby",
+    "title": "代码清单25-7: 参数、参数界面与两组关系的建立、查询、覆盖、拆除",
+    "lang": "bash",
     "chapter_file": "chapter-025.md",
-    "line": 292,
-    "extracted_file": "src\\代码清单25-5_ 联系人JSON保存与加载.rb",
+    "line": 208,
+    "extracted_file": "src\\代码清单25-7_ 参数、参数界面与两组关系的建立、查询、覆盖、拆除.sh",
     "source": null
   },
   {
-    "title": "代码清单25-6: 生成的contacts.json内容",
+    "title": "代码清单26-1: contracts 表、唯一索引与外键（节选）",
+    "lang": "sql",
+    "chapter_file": "chapter-026.md",
+    "line": 30,
+    "extracted_file": "src\\代码清单26-1_ contracts 表、唯一索引与外键（节选）.sql",
+    "source": "code/lab-management-system-shared/drizzle/0000_target_ddl.sql"
+  },
+  {
+    "title": "代码清单26-2: 合同域五条路由",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单26-2_ 合同域五条路由.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单26-3: 合同控制器五动作",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单26-3_ 合同控制器五动作.rb",
+    "source": "code/lab-management-system-rails/app/controllers/contracts_controller.rb"
+  },
+  {
+    "title": "代码清单26-4: 字段白名单、创建与编号生成（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单26-4_ 字段白名单、创建与编号生成（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/contracts/contract_service.rb"
+  },
+  {
+    "title": "代码清单26-5: 单据编号三案对比（教学片段——非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单26-5_ 单据编号三案对比（教学片段——非仓内文件）.rb",
+    "source": null
+  },
+  {
+    "title": "代码清单26-6: 合同创建回执（演示值——非仓内文件）",
     "lang": "json",
-    "chapter_file": "chapter-025.md",
-    "line": 332,
-    "extracted_file": "src\\代码清单25-6_ 生成的contacts.json内容.json",
+    "chapter_file": "chapter-026.md",
+    "line": 212,
+    "extracted_file": "src\\代码清单26-6_ 合同创建回执（演示值——非仓内文件）.json",
     "source": null
   },
   {
-    "title": "代码清单26-1: SecureRandom 生成 UUID",
+    "title": "代码清单26-7: status 的默认值与白名单（service 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-026.md",
-    "line": 33,
-    "extracted_file": "src\\代码清单26-1_ SecureRandom 生成 UUID.rb",
-    "source": null
+    "line": 246,
+    "extracted_file": "src\\代码清单26-7_ status 的默认值与白名单（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/contracts/contract_service.rb"
   },
   {
-    "title": "代码清单26-2: Contact 联系人数据模型",
+    "title": "代码清单26-8: 查、改、删与白名单提取（service 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-026.md",
-    "line": 108,
-    "extracted_file": "src\\代码清单26-2_ Contact 联系人数据模型.rb",
-    "source": null
+    "line": 273,
+    "extracted_file": "src\\代码清单26-8_ 查、改、删与白名单提取（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/contracts/contract_service.rb"
   },
   {
-    "title": "代码清单26-3: 联系人管理器与 CRUD 持久化",
+    "title": "代码清单26-9: 全局 404 处理里的 uuid 启发式（application_controller 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-026.md",
-    "line": 182,
-    "extracted_file": "src\\代码清单26-3_ 联系人管理器与 CRUD 持久化.rb",
-    "source": null
+    "line": 316,
+    "extracted_file": "src\\代码清单26-9_ 全局 404 处理里的 uuid 启发式（application_controller 节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/application_controller.rb"
   },
   {
-    "title": "代码清单26-4: 完整 CRUD 工作流演示",
+    "title": "代码清单26-10: BusinessEnvelope 404 覆写（文件头与 rescue 覆写段）",
     "lang": "ruby",
     "chapter_file": "chapter-026.md",
-    "line": 332,
-    "extracted_file": "src\\代码清单26-4_ 完整 CRUD 工作流演示.rb",
-    "source": null
+    "line": 341,
+    "extracted_file": "src\\代码清单26-10_ BusinessEnvelope 404 覆写（文件头与 rescue 覆写段）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/concerns/business_envelope.rb"
   },
   {
-    "title": "代码清单26-5: 运行 CRUD 演示脚本",
+    "title": "代码清单26-11: 列表信封与枚举参数闸（business_envelope.rb 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 363,
+    "extracted_file": "src\\代码清单26-11_ 列表信封与枚举参数闸（business_envelope.rb 节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/concerns/business_envelope.rb"
+  },
+  {
+    "title": "代码清单26-12: 列表过滤与排序（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-026.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单26-12_ 列表过滤与排序（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/contracts/contract_service.rb"
+  },
+  {
+    "title": "代码清单26-13: 创建合同与两个错误分支",
     "lang": "bash",
     "chapter_file": "chapter-026.md",
-    "line": 434,
-    "extracted_file": "src\\代码清单26-5_ 运行 CRUD 演示脚本.sh",
+    "line": 428,
+    "extracted_file": "src\\代码清单26-13_ 创建合同与两个错误分支.sh",
     "source": null
   },
   {
-    "title": "代码清单27-1: Contact 联系人字段一览",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 29,
-    "extracted_file": "src\\代码清单27-1_ Contact 联系人字段一览.rb",
+    "title": "代码清单26-14: 两个错误分支（撞编号与非法状态）",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 449,
+    "extracted_file": "src\\代码清单26-14_ 两个错误分支（撞编号与非法状态）.sh",
     "source": null
   },
   {
-    "title": "代码清单27-2: 多条件搜索方法",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 37,
-    "extracted_file": "src\\代码清单27-2_ 多条件搜索方法.rb",
+    "title": "代码清单26-15: 列表过滤与详情查询",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 474,
+    "extracted_file": "src\\代码清单26-15_ 列表过滤与详情查询.sh",
     "source": null
   },
   {
-    "title": "代码清单27-3: 多条件搜索使用示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 65,
-    "extracted_file": "src\\代码清单27-3_ 多条件搜索使用示例.rb",
+    "title": "代码清单26-16: 更新与编号不可变验证",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 490,
+    "extracted_file": "src\\代码清单26-16_ 更新与编号不可变验证.sh",
     "source": null
   },
   {
-    "title": "代码清单27-4: 正则匹配 gmail 邮箱",
+    "title": "代码清单26-17: 删除与 404 复查",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 501,
+    "extracted_file": "src\\代码清单26-17_ 删除与 404 复查.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: sample_receipts 与 samples 表、外键与唯一索引（节选）",
+    "lang": "sql",
+    "chapter_file": "chapter-027.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单27-1_ sample_receipts 与 samples 表、外键与唯一索引（节选）.sql",
+    "source": "code/lab-management-system-shared/drizzle/0000_target_ddl.sql"
+  },
+  {
+    "title": "代码清单27-2: 接样单域路由与样品 ext 端点（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-027.md",
+    "line": 78,
+    "extracted_file": "src\\代码清单27-2_ 接样单域路由与样品 ext 端点（节选）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单27-3: 接样单控制器：列表与增改删（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单27-3_ 接样单控制器：列表与增改删（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
+  },
+  {
+    "title": "代码清单27-4: 创建：合同存在性校验与三个初值（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单27-4_ 创建：合同存在性校验与三个初值（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/sample_receipt_service.rb"
+  },
+  {
+    "title": "代码清单27-5: 更新：标量白名单与数组字段（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单27-5_ 更新：标量白名单与数组字段（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/sample_receipt_service.rb"
+  },
+  {
+    "title": "代码清单27-6: 流程历史两案对比（教学片段——非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 191,
+    "extracted_file": "src\\代码清单27-6_ 流程历史两案对比（教学片段——非仓内文件）.rb",
+    "source": null
+  },
+  {
+    "title": "代码清单27-7: 阶段闸、推进与历史追加（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单27-7_ 阶段闸、推进与历史追加（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/sample_receipt_service.rb"
+  },
+  {
+    "title": "代码清单27-8: 流程历史条目（演示值——非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-027.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单27-8_ 流程历史条目（演示值——非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单27-9: 流程历史查询端点",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 247,
+    "extracted_file": "src\\代码清单27-9_ 流程历史查询端点.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
+  },
+  {
+    "title": "代码清单27-10: ext 的三处读写口径（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 267,
+    "extracted_file": "src\\代码清单27-10_ ext 的三处读写口径（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/samples/sample_service.rb"
+  },
+  {
+    "title": "代码清单27-11: 一个 action，六枚锚",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单27-11_ 一个 action，六枚锚.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
+  },
+  {
+    "title": "代码清单27-12: dto 三块拼装（receipt_fields 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-027.md",
+    "line": 321,
+    "extracted_file": "src\\代码清单27-12_ dto 三块拼装（receipt_fields 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/receipt_fields.rb"
+  },
+  {
+    "title": "代码清单27-13: 创建接样单与合同校验分支",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单27-13_ 创建接样单与合同校验分支.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-14: 列表、详情聚合与历史查询",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 387,
+    "extracted_file": "src\\代码清单27-14_ 列表、详情聚合与历史查询.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-15: ext 补录与级联删除",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单27-15_ ext 补录与级联删除.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-1: has_many / belongs_to 声明式关联（教学片段——非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单28-1_ has_many _ belongs_to 声明式关联（教学片段——非仓内文件）.rb",
+    "source": null
+  },
+  {
+    "title": "代码清单28-2: test_records 表与三条外键（节选）",
+    "lang": "sql",
+    "chapter_file": "chapter-028.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单28-2_ test_records 表与三条外键（节选）.sql",
+    "source": "code/lab-management-system-shared/drizzle/0000_target_ddl.sql"
+  },
+  {
+    "title": "代码清单28-3: resources 嵌套写法长什么样（教学片段——非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
     "line": 95,
-    "extracted_file": "src\\代码清单27-4_ 正则匹配 gmail 邮箱.rb",
+    "extracted_file": "src\\代码清单28-3_ resources 嵌套写法长什么样（教学片段——非仓内文件）.rb",
     "source": null
   },
   {
-    "title": "代码清单27-5: 支持正则表达式的搜索方法",
+    "title": "代码清单28-4: 样品与检测记录的路由段（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 108,
-    "extracted_file": "src\\代码清单27-5_ 支持正则表达式的搜索方法.rb",
-    "source": null
+    "chapter_file": "chapter-028.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单28-4_ 样品与检测记录的路由段（节选）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
   },
   {
-    "title": "代码清单27-6: 正则搜索使用示例",
+    "title": "代码清单28-5: 样品控制器：五动作（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-027.md",
+    "chapter_file": "chapter-028.md",
     "line": 137,
-    "extracted_file": "src\\代码清单27-6_ 正则搜索使用示例.rb",
-    "source": null
+    "extracted_file": "src\\代码清单28-5_ 样品控制器：五动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/samples_controller.rb"
   },
   {
-    "title": "代码清单27-7: 按姓名单键排序示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 172,
-    "extracted_file": "src\\代码清单27-7_ 按姓名单键排序示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-8: 先按姓再按全名的多键排序",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 189,
-    "extracted_file": "src\\代码清单27-8_ 先按姓再按全名的多键排序.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-9: VIP 优先的自定义排序",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 205,
-    "extracted_file": "src\\代码清单27-9_ VIP 优先的自定义排序.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-10: 搜索并排序组合方法",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 225,
-    "extracted_file": "src\\代码清单27-10_ 搜索并排序组合方法.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-11: 搜索排序组合使用示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 259,
-    "extracted_file": "src\\代码清单27-11_ 搜索排序组合使用示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-12: 分页方法实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 283,
-    "extracted_file": "src\\代码清单27-12_ 分页方法实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-13: 搜索排序分页整合",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 319,
-    "extracted_file": "src\\代码清单27-13_ 搜索排序分页整合.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-14: 分页搜索使用示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 335,
-    "extracted_file": "src\\代码清单27-14_ 分页搜索使用示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-15: 姓名哈希索引加速查找",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 391,
-    "extracted_file": "src\\代码清单27-15_ 姓名哈希索引加速查找.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-16: 搜索排序分页完整实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 419,
-    "extracted_file": "src\\代码清单27-16_ 搜索排序分页完整实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-17: 搜索排序分页演示脚本",
-    "lang": "ruby",
-    "chapter_file": "chapter-027.md",
-    "line": 644,
-    "extracted_file": "src\\代码清单27-17_ 搜索排序分页演示脚本.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单27-18: 运行搜索排序演示",
-    "lang": "bash",
-    "chapter_file": "chapter-027.md",
-    "line": 710,
-    "extracted_file": "src\\代码清单27-18_ 运行搜索排序演示.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-1: Sinatra Hello World",
+    "title": "代码清单28-6: 创建样品：receiptId 显式校验（service 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-028.md",
-    "line": 35,
-    "extracted_file": "src\\代码清单28-1_ Sinatra Hello World.rb",
+    "line": 177,
+    "extracted_file": "src\\代码清单28-6_ 创建样品：receiptId 显式校验（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/samples/sample_service.rb"
+  },
+  {
+    "title": "代码清单28-7: 检测记录控制器：五动作与改判（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单28-7_ 检测记录控制器：五动作与改判（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/test_records_controller.rb"
+  },
+  {
+    "title": "代码清单28-8: 创建检测记录：四必填，父存在性交外键（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单28-8_ 创建检测记录：四必填，父存在性交外键（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/test_records/test_record_service.rb"
+  },
+  {
+    "title": "代码清单28-9: 改判的两条路（教学片段——非仓内文件）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单28-9_ 改判的两条路（教学片段——非仓内文件）.rb",
     "source": null
   },
   {
-    "title": "代码清单28-2: 安装 Sinatra",
+    "title": "代码清单28-10: set_verdict：直写可置 null（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-028.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单28-10_ set_verdict：直写可置 null（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/test_records/test_record_service.rb"
+  },
+  {
+    "title": "代码清单28-11: 样品 CRUD 与父闸校验",
     "lang": "bash",
     "chapter_file": "chapter-028.md",
-    "line": 91,
-    "extracted_file": "src\\代码清单28-2_ 安装 Sinatra.sh",
+    "line": 329,
+    "extracted_file": "src\\代码清单28-11_ 样品 CRUD 与父闸校验.sh",
     "source": null
   },
   {
-    "title": "代码清单28-3: 最小可运行的 Sinatra 应用",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 98,
-    "extracted_file": "src\\代码清单28-3_ 最小可运行的 Sinatra 应用.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-4: 启动最小 Sinatra 应用",
+    "title": "代码清单28-12: 改判、撤销与级联",
     "lang": "bash",
     "chapter_file": "chapter-028.md",
-    "line": 120,
-    "extracted_file": "src\\代码清单28-4_ 启动最小 Sinatra 应用.sh",
+    "line": 377,
+    "extracted_file": "src\\代码清单28-12_ 改判、撤销与级联.sh",
     "source": null
   },
   {
-    "title": "代码清单28-5: 计时日志中间件实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 149,
-    "extracted_file": "src\\代码清单28-5_ 计时日志中间件实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-6: 挂载中间件的应用",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 183,
-    "extracted_file": "src\\代码清单28-6_ 挂载中间件的应用.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-7: 运行中间件示例应用",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 219,
-    "extracted_file": "src\\代码清单28-7_ 运行中间件示例应用.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-8: Rackup 部署配置文件",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 234,
-    "extracted_file": "src\\代码清单28-8_ Rackup 部署配置文件.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-9: 使用 rackup 启动应用",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 254,
-    "extracted_file": "src\\代码清单28-9_ 使用 rackup 启动应用.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-10: Article 文章数据模型",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 285,
-    "extracted_file": "src\\代码清单28-10_ Article 文章数据模型.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-11: 文章模型测试脚本",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 347,
-    "extracted_file": "src\\代码清单28-11_ 文章模型测试脚本.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-12: 运行文章模型测试",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 381,
-    "extracted_file": "src\\代码清单28-12_ 运行文章模型测试.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-13: Gemfile 依赖声明",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 427,
-    "extracted_file": "src\\代码清单28-13_ Gemfile 依赖声明.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-14: 博客主应用完整路由",
-    "lang": "ruby",
-    "chapter_file": "chapter-028.md",
-    "line": 446,
-    "extracted_file": "src\\代码清单28-14_ 博客主应用完整路由.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单28-15: 直接运行启动博客",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 569,
-    "extracted_file": "src\\代码清单28-15_ 直接运行启动博客.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-16: 用 Rackup 启动博客",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 574,
-    "extracted_file": "src\\代码清单28-16_ 用 Rackup 启动博客.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单28-17: 用 Bundler 启动博客",
-    "lang": "bash",
-    "chapter_file": "chapter-028.md",
-    "line": 579,
-    "extracted_file": "src\\代码清单28-17_ 用 Bundler 启动博客.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单29-1: RESTful 路由对比示例",
+    "title": "代码清单29-1: SUBMIT_NEXT 与 RETURN_PREV：顺序链与回退链（service 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-029.md",
-    "line": 35,
-    "extracted_file": "src\\代码清单29-1_ RESTful 路由对比示例.rb",
-    "source": null
+    "line": 20,
+    "extracted_file": "src\\代码清单29-1_ SUBMIT_NEXT 与 RETURN_PREV：顺序链与回退链（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/report_flow_service.rb"
   },
   {
-    "title": "代码清单29-2: 启用方法覆盖中间件",
+    "title": "代码清单29-2: 任务分配与七条 act 路由（routes.rb 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-029.md",
-    "line": 85,
-    "extracted_file": "src\\代码清单29-2_ 启用方法覆盖中间件.rb",
-    "source": null
+    "line": 49,
+    "extracted_file": "src\\代码清单29-2_ 任务分配与七条 act 路由（routes.rb 节选）.rb",
+    "source": "code/lab-management-system-rails/config/routes.rb"
   },
   {
-    "title": "代码清单29-3: 隐藏字段模拟 PUT/DELETE",
-    "lang": "html",
-    "chapter_file": "chapter-029.md",
-    "line": 92,
-    "extracted_file": "src\\代码清单29-3_ 隐藏字段模拟 PUT_DELETE.html",
-    "source": null
-  },
-  {
-    "title": "代码清单29-4: Article 模型完整版含更新",
+    "title": "代码清单29-3: 七个一行动作与 act_flow 汇聚（controller 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-029.md",
-    "line": 116,
-    "extracted_file": "src\\代码清单29-4_ Article 模型完整版含更新.rb",
-    "source": null
+    "line": 64,
+    "extracted_file": "src\\代码清单29-3_ 七个一行动作与 act_flow 汇聚（controller 节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
   },
   {
-    "title": "代码清单29-5: 命令行验证 update 方法",
+    "title": "代码清单29-4: act 汇聚与逐条执行（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-029.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单29-4_ act 汇聚与逐条执行（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/report_flow_service.rb"
+  },
+  {
+    "title": "代码清单29-5: assign_task：填字段与推进一步到位（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-029.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单29-5_ assign_task：填字段与推进一步到位（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/sample_receipt_service.rb"
+  },
+  {
+    "title": "代码清单29-6: 任务分配与错站回执",
     "lang": "bash",
-    "chapter_file": "chapter-029.md",
-    "line": 182,
-    "extracted_file": "src\\代码清单29-5_ 命令行验证 update 方法.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单29-6: 博客完整 CRUD 路由",
-    "lang": "ruby",
     "chapter_file": "chapter-029.md",
     "line": 204,
-    "extracted_file": "src\\代码清单29-6_ 博客完整 CRUD 路由.rb",
+    "extracted_file": "src\\代码清单29-6_ 任务分配与错站回执.sh",
     "source": null
   },
   {
-    "title": "代码清单29-7: 页面布局模板 layout.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 352,
-    "extracted_file": "src\\代码清单29-7_ 页面布局模板 layout.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-8: 文章列表页 index.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 388,
-    "extracted_file": "src\\代码清单29-8_ 文章列表页 index.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-9: 新建文章表单 new.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 407,
-    "extracted_file": "src\\代码清单29-9_ 新建文章表单 new.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-10: 编辑文章表单 edit.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 422,
-    "extracted_file": "src\\代码清单29-10_ 编辑文章表单 edit.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-11: 文章详情页 show.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 440,
-    "extracted_file": "src\\代码清单29-11_ 文章详情页 show.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-12: 404 页面 not_found.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-029.md",
-    "line": 460,
-    "extracted_file": "src\\代码清单29-12_ 404 页面 not_found.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-13: 博客 Gemfile 内容",
-    "lang": "ruby",
-    "chapter_file": "chapter-029.md",
-    "line": 489,
-    "extracted_file": "src\\代码清单29-13_ 博客 Gemfile 内容.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单29-14: 启动完整博客",
+    "title": "代码清单29-7: 退回、撤回与契约闸",
     "lang": "bash",
     "chapter_file": "chapter-029.md",
-    "line": 498,
-    "extracted_file": "src\\代码清单29-14_ 启动完整博客.sh",
+    "line": 231,
+    "extracted_file": "src\\代码清单29-7_ 退回、撤回与契约闸.sh",
     "source": null
   },
   {
-    "title": "代码清单30-1: 基础布局模板 layout.erb",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 47,
-    "extracted_file": "src\\代码清单30-1_ 基础布局模板 layout.erb.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-2: 文章局部模板 _article",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 83,
-    "extracted_file": "src\\代码清单30-2_ 文章局部模板 _article.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-3: 在列表页引入局部模板",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 101,
-    "extracted_file": "src\\代码清单30-3_ 在列表页引入局部模板.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-4: 博客外部样式表",
-    "lang": "css",
-    "chapter_file": "chapter-030.md",
-    "line": 133,
-    "extracted_file": "src\\代码清单30-4_ 博客外部样式表.css",
-    "source": null
-  },
-  {
-    "title": "代码清单30-5: 引入外部样式表",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 208,
-    "extracted_file": "src\\代码清单30-5_ 引入外部样式表.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-6: 博客表单 HTML 结构",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 220,
-    "extracted_file": "src\\代码清单30-6_ 博客表单 HTML 结构.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-7: 表单样式 CSS",
-    "lang": "css",
-    "chapter_file": "chapter-030.md",
-    "line": 243,
-    "extracted_file": "src\\代码清单30-7_ 表单样式 CSS.css",
-    "source": null
-  },
-  {
-    "title": "代码清单30-8: viewport 响应式设置",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 286,
-    "extracted_file": "src\\代码清单30-8_ viewport 响应式设置.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-9: 移动端媒体查询样式",
-    "lang": "css",
-    "chapter_file": "chapter-030.md",
-    "line": 292,
-    "extracted_file": "src\\代码清单30-9_ 移动端媒体查询样式.css",
-    "source": null
-  },
-  {
-    "title": "代码清单30-10: 引入 Bootstrap",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 314,
-    "extracted_file": "src\\代码清单30-10_ 引入 Bootstrap.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-11: Bootstrap 版页面结构",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 321,
-    "extracted_file": "src\\代码清单30-11_ Bootstrap 版页面结构.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-12: 改造后的完整布局模板",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 355,
-    "extracted_file": "src\\代码清单30-12_ 改造后的完整布局模板.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-13: 卡片式文章列表页",
-    "lang": "erb",
-    "chapter_file": "chapter-030.md",
-    "line": 400,
-    "extracted_file": "src\\代码清单30-13_ 卡片式文章列表页.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单30-14: truncate 辅助方法",
+    "title": "代码清单30-1: 六枚共享 @impl 的堆叠区（controller 节选）",
     "lang": "ruby",
     "chapter_file": "chapter-030.md",
-    "line": 447,
-    "extracted_file": "src\\代码清单30-14_ truncate 辅助方法.rb",
+    "line": 15,
+    "extracted_file": "src\\代码清单30-1_ 六枚共享 @impl 的堆叠区（controller 节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
+  },
+  {
+    "title": "代码清单30-2: 报告四阶段的四个一行动作（controller 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-030.md",
+    "line": 37,
+    "extracted_file": "src\\代码清单30-2_ 报告四阶段的四个一行动作（controller 节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/receipts_controller.rb"
+  },
+  {
+    "title": "代码清单30-3: 服务头注释里的动作地图（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-030.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单30-3_ 服务头注释里的动作地图（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/report_flow_service.rb"
+  },
+  {
+    "title": "代码清单30-4: act_archived_one：归档站特护分支（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-030.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单30-4_ act_archived_one：归档站特护分支（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/receipts/report_flow_service.rb"
+  },
+  {
+    "title": "代码清单30-5: 四发 submit，走完报告四阶段",
+    "lang": "bash",
+    "chapter_file": "chapter-030.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单30-5_ 四发 submit，走完报告四阶段.sh",
     "source": null
   },
   {
-    "title": "代码清单31-1: 创建 Rails 社交应用项目",
+    "title": "代码清单30-6: 归档之后：补审计与撞闸",
+    "lang": "bash",
+    "chapter_file": "chapter-030.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单30-6_ 归档之后：补审计与撞闸.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-1: 统计域控制器全貌",
+    "lang": "ruby",
+    "chapter_file": "chapter-031.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单31-1_ 统计域控制器全貌.rb",
+    "source": "code/lab-management-system-rails/app/controllers/summary_controller.rb"
+  },
+  {
+    "title": "代码清单31-2: 六列静态表头与汇总主方法（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-031.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单31-2_ 六列静态表头与汇总主方法（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/summary/summary_service.rb"
+  },
+  {
+    "title": "代码清单31-3: 汇总查询的口径（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-031.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单31-3_ 汇总查询的口径（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/summary/summary_service.rb"
+  },
+  {
+    "title": "代码清单31-4: 统计主方法（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-031.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单31-4_ 统计主方法（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/summary/summary_service.rb"
+  },
+  {
+    "title": "代码清单31-5: 状态三桶与通用取数器（service 节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-031.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单31-5_ 状态三桶与通用取数器（service 节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/summary/summary_service.rb"
+  },
+  {
+    "title": "代码清单31-6: 报表与统计的四次请求（本章操作步骤，非仓内文件）",
     "lang": "bash",
     "chapter_file": "chapter-031.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单31-6_ 报表与统计的四次请求（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-7: stats 回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-031.md",
+    "line": 176,
+    "extracted_file": "src\\代码清单31-7_ stats 回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单32-1: 认证域控制器头部与当前会话动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-032.md",
     "line": 9,
-    "extracted_file": "src\\代码清单31-1_ 创建 Rails 社交应用项目.sh",
-    "source": null
+    "extracted_file": "src\\代码清单32-1_ 认证域控制器头部与当前会话动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/auth_controller.rb"
   },
   {
-    "title": "代码清单31-2: 按需裁剪组件创建项目",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 81,
-    "extracted_file": "src\\代码清单31-2_ 按需裁剪组件创建项目.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-3: 模型查找与关联查询示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 121,
-    "extracted_file": "src\\代码清单31-3_ 模型查找与关联查询示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-4: scaffold 生成用户与好友资源",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 157,
-    "extracted_file": "src\\代码清单31-4_ scaffold 生成用户与好友资源.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-5: 用户表迁移与唯一索引",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 167,
-    "extracted_file": "src\\代码清单31-5_ 用户表迁移与唯一索引.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-6: 用户模型双向关注关联",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 200,
-    "extracted_file": "src\\代码清单31-6_ 用户模型双向关注关联.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-7: Friendship 中间表防重校验",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 224,
-    "extracted_file": "src\\代码清单31-7_ Friendship 中间表防重校验.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-8: scaffold 生成帖子 CRUD",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 242,
-    "extracted_file": "src\\代码清单31-8_ scaffold 生成帖子 CRUD.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-9: 一行声明七条 RESTful 路由",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 270,
-    "extracted_file": "src\\代码清单31-9_ 一行声明七条 RESTful 路由.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-10: 社交应用完整路由配置",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 292,
-    "extracted_file": "src\\代码清单31-10_ 社交应用完整路由配置.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-11: 自定义关注与取关路由",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 334,
-    "extracted_file": "src\\代码清单31-11_ 自定义关注与取关路由.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-12: 关注控制器与 Session 认证",
-    "lang": "ruby",
-    "chapter_file": "chapter-031.md",
-    "line": 351,
-    "extracted_file": "src\\代码清单31-12_ 关注控制器与 Session 认证.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单31-13: 生成并进入项目目录",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 388,
-    "extracted_file": "src\\代码清单31-13_ 生成并进入项目目录.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-14: 批量生成四个模型脚手架",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 397,
-    "extracted_file": "src\\代码清单31-14_ 批量生成四个模型脚手架.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-15: 执行数据库迁移",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 406,
-    "extracted_file": "src\\代码清单31-15_ 执行数据库迁移.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单31-16: 启动 Rails 服务器",
-    "lang": "bash",
-    "chapter_file": "chapter-031.md",
-    "line": 416,
-    "extracted_file": "src\\代码清单31-16_ 启动 Rails 服务器.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单32-1: 一行声明启用安全密码",
+    "title": "代码清单32-2: login 动作（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-032.md",
-    "line": 59,
-    "extracted_file": "src\\代码清单32-1_ 一行声明启用安全密码.rb",
-    "source": null
+    "line": 36,
+    "extracted_file": "src\\代码清单32-2_ login 动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/auth_controller.rb"
   },
   {
-    "title": "代码清单32-2: 用户表迁移含密码摘要字段",
+    "title": "代码清单32-3: 密码登录的服务层实现（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-032.md",
-    "line": 84,
-    "extracted_file": "src\\代码清单32-2_ 用户表迁移含密码摘要字段.rb",
-    "source": null
+    "line": 43,
+    "extracted_file": "src\\代码清单32-3_ 密码登录的服务层实现（节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/auth/auth_service.rb"
   },
   {
-    "title": "代码清单32-3: 用户模型验证与邮箱小写化",
+    "title": "代码清单32-4: 会话凭证的组装（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-032.md",
-    "line": 106,
-    "extracted_file": "src\\代码清单32-3_ 用户模型验证与邮箱小写化.rb",
-    "source": null
+    "line": 67,
+    "extracted_file": "src\\代码清单32-4_ 会话凭证的组装（节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/auth/auth_service.rb"
   },
   {
-    "title": "代码清单32-4: 执行迁移生成用户表",
+    "title": "代码清单32-5: logout 动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-032.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单32-5_ logout 动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/auth_controller.rb"
+  },
+  {
+    "title": "代码清单32-6: switch_tenant 动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-032.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单32-6_ switch_tenant 动作（节选）.rb",
+    "source": "code/lab-management-system-rails/app/controllers/auth_controller.rb"
+  },
+  {
+    "title": "代码清单32-7: 选租户换发的服务层实现（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-032.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单32-7_ 选租户换发的服务层实现（节选）.rb",
+    "source": "code/lab-management-system-rails/app/services/auth/auth_service.rb"
+  },
+  {
+    "title": "代码清单32-8: 认证四件套的四次请求（本章操作步骤，非仓内文件）",
     "lang": "bash",
     "chapter_file": "chapter-032.md",
-    "line": 135,
-    "extracted_file": "src\\代码清单32-4_ 执行迁移生成用户表.sh",
+    "line": 131,
+    "extracted_file": "src\\代码清单32-8_ 认证四件套的四次请求（本章操作步骤，非仓内文件）.sh",
     "source": null
   },
   {
-    "title": "代码清单32-5: 认证基础设施与登录保护",
-    "lang": "ruby",
+    "title": "代码清单32-9: 登录回执示意（演示值，非仓内文件）",
+    "lang": "json",
     "chapter_file": "chapter-032.md",
-    "line": 162,
-    "extracted_file": "src\\代码清单32-5_ 认证基础设施与登录保护.rb",
+    "line": 154,
+    "extracted_file": "src\\代码清单32-9_ 登录回执示意（演示值，非仓内文件）.json",
     "source": null
   },
   {
-    "title": "代码清单32-6: 注册控制器与强参数",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 207,
-    "extracted_file": "src\\代码清单32-6_ 注册控制器与强参数.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-7: 用户注册表单视图",
-    "lang": "erb",
-    "chapter_file": "chapter-032.md",
-    "line": 249,
-    "extracted_file": "src\\代码清单32-7_ 用户注册表单视图.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-8: 登录与退出会话控制器",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 311,
-    "extracted_file": "src\\代码清单32-8_ 登录与退出会话控制器.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-9: 登录表单视图",
-    "lang": "erb",
-    "chapter_file": "chapter-032.md",
-    "line": 354,
-    "extracted_file": "src\\代码清单32-9_ 登录表单视图.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-10: 门卫过滤器保护仪表盘",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 394,
-    "extracted_file": "src\\代码清单32-10_ 门卫过滤器保护仪表盘.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-11: 帖子控制器的登录保护",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 413,
-    "extracted_file": "src\\代码清单32-11_ 帖子控制器的登录保护.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-12: 删除帖子的所有权校验",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 436,
-    "extracted_file": "src\\代码清单32-12_ 删除帖子的所有权校验.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-13: 认证相关路由集中声明",
-    "lang": "ruby",
-    "chapter_file": "chapter-032.md",
-    "line": 450,
-    "extracted_file": "src\\代码清单32-13_ 认证相关路由集中声明.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单32-14: 导航栏按登录状态渲染",
-    "lang": "erb",
-    "chapter_file": "chapter-032.md",
-    "line": 493,
-    "extracted_file": "src\\代码清单32-14_ 导航栏按登录状态渲染.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-1: 一对多基础关联声明",
+    "title": "代码清单33-1: 租户模型全文",
     "lang": "ruby",
     "chapter_file": "chapter-033.md",
-    "line": 19,
-    "extracted_file": "src\\代码清单33-1_ 一对多基础关联声明.rb",
-    "source": null
+    "line": 15,
+    "extracted_file": "src\\代码清单33-1_ 租户模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/tenant.rb"
   },
   {
-    "title": "代码清单33-2: 关联带来的便捷数据操作",
+    "title": "代码清单33-2: 租户管理面的五条路由（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-033.md",
-    "line": 33,
-    "extracted_file": "src\\代码清单33-2_ 关联带来的便捷数据操作.rb",
-    "source": null
+    "line": 32,
+    "extracted_file": "src\\代码清单33-2_ 租户管理面的五条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
   },
   {
-    "title": "代码清单33-3: 点赞功能多对多关联",
+    "title": "代码清单33-3: UUID 形状校验与兜底（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-033.md",
-    "line": 64,
-    "extracted_file": "src\\代码清单33-3_ 点赞功能多对多关联.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-4: 点赞与计数的关联操作",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 83,
-    "extracted_file": "src\\代码清单33-4_ 点赞与计数的关联操作.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-5: counter_cache 计数缓存",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 99,
-    "extracted_file": "src\\代码清单33-5_ counter_cache 计数缓存.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-6: 自引用关联实现嵌套评论",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 113,
-    "extracted_file": "src\\代码清单33-6_ 自引用关联实现嵌套评论.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-7: 帖子表迁移与计数字段",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 164,
-    "extracted_file": "src\\代码清单33-7_ 帖子表迁移与计数字段.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-8: 评论表迁移与自关联索引",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 184,
-    "extracted_file": "src\\代码清单33-8_ 评论表迁移与自关联索引.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-9: 点赞表多态关联迁移",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 206,
-    "extracted_file": "src\\代码清单33-9_ 点赞表多态关联迁移.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-10: 用户模型级联删除关联",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 230,
-    "extracted_file": "src\\代码清单33-10_ 用户模型级联删除关联.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-11: 帖子模型校验与作用域",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 251,
-    "extracted_file": "src\\代码清单33-11_ 帖子模型校验与作用域.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-12: 评论嵌套回复与深度计算",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 273,
-    "extracted_file": "src\\代码清单33-12_ 评论嵌套回复与深度计算.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-13: 点赞模型防重复校验",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 312,
-    "extracted_file": "src\\代码清单33-13_ 点赞模型防重复校验.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-14: 帖子控制器与预加载优化",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 341,
-    "extracted_file": "src\\代码清单33-14_ 帖子控制器与预加载优化.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-15: 评论创建与回复控制器",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 413,
-    "extracted_file": "src\\代码清单33-15_ 评论创建与回复控制器.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-16: 点赞切换控制器实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 450,
-    "extracted_file": "src\\代码清单33-16_ 点赞切换控制器实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-17: 帖子详情页视图",
-    "lang": "erb",
-    "chapter_file": "chapter-033.md",
-    "line": 489,
-    "extracted_file": "src\\代码清单33-17_ 帖子详情页视图.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-18: 评论局部模板递归渲染",
-    "lang": "erb",
-    "chapter_file": "chapter-033.md",
-    "line": 536,
-    "extracted_file": "src\\代码清单33-18_ 评论局部模板递归渲染.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-19: 评论表单局部模板",
-    "lang": "erb",
-    "chapter_file": "chapter-033.md",
-    "line": 579,
-    "extracted_file": "src\\代码清单33-19_ 评论表单局部模板.erb",
-    "source": null
-  },
-  {
-    "title": "代码清单33-20: 嵌套评论与点赞路由",
-    "lang": "ruby",
-    "chapter_file": "chapter-033.md",
-    "line": 605,
-    "extracted_file": "src\\代码清单33-20_ 嵌套评论与点赞路由.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单34-1: 关注表迁移与唯一索引",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 27,
-    "extracted_file": "src\\代码清单34-1_ 关注表迁移与唯一索引.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单34-2: 关注模型禁止自我关注",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
     "line": 55,
-    "extracted_file": "src\\代码清单34-2_ 关注模型禁止自我关注.rb",
-    "source": null
+    "extracted_file": "src\\代码清单33-3_ UUID 形状校验与兜底（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/application_controller.rb"
   },
   {
-    "title": "代码清单34-3: 用户双向关注关联声明",
+    "title": "代码清单33-4: 租户控制器头部与列表、创建、详情动作（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 75,
-    "extracted_file": "src\\代码清单34-3_ 用户双向关注关联声明.rb",
-    "source": null
+    "chapter_file": "chapter-033.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单33-4_ 租户控制器头部与列表、创建、详情动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_tenants_controller.rb"
   },
   {
-    "title": "代码清单34-4: 关注取关与判断方法",
+    "title": "代码清单33-5: 家族分页信封助手（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 91,
-    "extracted_file": "src\\代码清单34-4_ 关注取关与判断方法.rb",
-    "source": null
+    "chapter_file": "chapter-033.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单33-5_ 家族分页信封助手（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/application_controller.rb"
   },
   {
-    "title": "代码清单34-5: 时间线 N+1 反面示例",
+    "title": "代码清单33-6: 更新租户动作（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 128,
-    "extracted_file": "src\\代码清单34-5_ 时间线 N+1 反面示例.rb",
-    "source": null
+    "chapter_file": "chapter-033.md",
+    "line": 129,
+    "extracted_file": "src\\代码清单33-6_ 更新租户动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_tenants_controller.rb"
   },
   {
-    "title": "代码清单34-6: 时间线查询三级优化对比",
+    "title": "代码清单33-7: 删除租户动作（节选）",
     "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 164,
-    "extracted_file": "src\\代码清单34-6_ 时间线查询三级优化对比.rb",
-    "source": null
+    "chapter_file": "chapter-033.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单33-7_ 删除租户动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_tenants_controller.rb"
   },
   {
-    "title": "代码清单34-7: 预加载分页的时间线方法",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 199,
-    "extracted_file": "src\\代码清单34-7_ 预加载分页的时间线方法.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单34-8: 多策略时间线服务",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 229,
-    "extracted_file": "src\\代码清单34-8_ 多策略时间线服务.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单34-9: 时间线控制器双格式响应",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 278,
-    "extracted_file": "src\\代码清单34-9_ 时间线控制器双格式响应.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单34-10: 关注与时间线路由设计",
-    "lang": "ruby",
-    "chapter_file": "chapter-034.md",
-    "line": 300,
-    "extracted_file": "src\\代码清单34-10_ 关注与时间线路由设计.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-1: 创建 API 模式电商应用",
+    "title": "代码清单33-8: 租户管理面六连发（本章操作步骤，非仓内文件）",
     "lang": "bash",
-    "chapter_file": "chapter-035.md",
-    "line": 108,
-    "extracted_file": "src\\代码清单35-1_ 创建 API 模式电商应用.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单35-2: 商品表迁移与价格精度",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 119,
-    "extracted_file": "src\\代码清单35-2_ 商品表迁移与价格精度.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-3: 订单表迁移与单号索引",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 142,
-    "extracted_file": "src\\代码清单35-3_ 订单表迁移与单号索引.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-4: 订单项中间表迁移",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 160,
-    "extracted_file": "src\\代码清单35-4_ 订单项中间表迁移.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-5: 订单模型枚举与单号生成",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 177,
-    "extracted_file": "src\\代码清单35-5_ 订单模型枚举与单号生成.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-6: 商品模型校验与作用域",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 202,
-    "extracted_file": "src\\代码清单35-6_ 商品模型校验与作用域.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-7: 商品 API 控制器完整实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 223,
-    "extracted_file": "src\\代码清单35-7_ 商品 API 控制器完整实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-8: API 版本化命名空间路由",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 311,
-    "extracted_file": "src\\代码清单35-8_ API 版本化命名空间路由.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-9: JSON 基础成功响应结构",
-    "lang": "json",
-    "chapter_file": "chapter-035.md",
-    "line": 343,
-    "extracted_file": "src\\代码清单35-9_ JSON 基础成功响应结构.json",
-    "source": null
-  },
-  {
-    "title": "代码清单35-10: JSON 列表响应含总数",
-    "lang": "json",
-    "chapter_file": "chapter-035.md",
-    "line": 361,
-    "extracted_file": "src\\代码清单35-10_ JSON 列表响应含总数.json",
-    "source": null
-  },
-  {
-    "title": "代码清单35-11: JSON 统一错误响应结构",
-    "lang": "json",
-    "chapter_file": "chapter-035.md",
-    "line": 376,
-    "extracted_file": "src\\代码清单35-11_ JSON 统一错误响应结构.json",
-    "source": null
-  },
-  {
-    "title": "代码清单35-12: 种子数据批量创建商品",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 389,
-    "extracted_file": "src\\代码清单35-12_ 种子数据批量创建商品.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单35-13: curl 测试商品接口",
-    "lang": "bash",
-    "chapter_file": "chapter-035.md",
-    "line": 407,
-    "extracted_file": "src\\代码清单35-13_ curl 测试商品接口.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单35-14: 订单状态机与流转判断",
-    "lang": "ruby",
-    "chapter_file": "chapter-035.md",
-    "line": 429,
-    "extracted_file": "src\\代码清单35-14_ 订单状态机与流转判断.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-1: 商品控制器CRUD骨架",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 29,
-    "extracted_file": "src\\代码清单36-1_ 商品控制器CRUD骨架.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-2: 商品模型验证规则",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 90,
-    "extracted_file": "src\\代码清单36-2_ 商品模型验证规则.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-3: 商品查询作用域定义",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 104,
-    "extracted_file": "src\\代码清单36-3_ 商品查询作用域定义.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-4: 链式调用查询作用域",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 117,
-    "extracted_file": "src\\代码清单36-4_ 链式调用查询作用域.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-5: 事务块基本写法",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
+    "chapter_file": "chapter-033.md",
     "line": 168,
-    "extracted_file": "src\\代码清单36-5_ 事务块基本写法.rb",
+    "extracted_file": "src\\代码清单33-8_ 租户管理面六连发（本章操作步骤，非仓内文件）.sh",
     "source": null
   },
   {
-    "title": "代码清单36-6: 事务内创建订单流程",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 177,
-    "extracted_file": "src\\代码清单36-6_ 事务内创建订单流程.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-7: 悲观锁两种加锁方式",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 232,
-    "extracted_file": "src\\代码清单36-7_ 悲观锁两种加锁方式.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-8: 乐观锁版本字段迁移",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 251,
-    "extracted_file": "src\\代码清单36-8_ 乐观锁版本字段迁移.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-9: 乐观锁更新SQL语句",
-    "lang": "sql",
-    "chapter_file": "chapter-036.md",
-    "line": 261,
-    "extracted_file": "src\\代码清单36-9_ 乐观锁更新SQL语句.sql",
-    "source": null
-  },
-  {
-    "title": "代码清单36-10: 乐观锁冲突重试处理",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 272,
-    "extracted_file": "src\\代码清单36-10_ 乐观锁冲突重试处理.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-11: 订单服务类完整实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 302,
-    "extracted_file": "src\\代码清单36-11_ 订单服务类完整实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-12: 商品API控制器实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 367,
-    "extracted_file": "src\\代码清单36-12_ 商品API控制器实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-13: 订单API控制器实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 472,
-    "extracted_file": "src\\代码清单36-13_ 订单API控制器实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单36-14: 电商API路由配置",
-    "lang": "ruby",
-    "chapter_file": "chapter-036.md",
-    "line": 591,
-    "extracted_file": "src\\代码清单36-14_ 电商API路由配置.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-1: Bearer令牌请求头格式",
-    "lang": "http",
-    "chapter_file": "chapter-037.md",
-    "line": 46,
-    "extracted_file": "src\\代码清单37-1_ Bearer令牌请求头格式.http",
-    "source": null
-  },
-  {
-    "title": "代码清单37-2: JWT头部Header结构",
+    "title": "代码清单33-9: 创建租户回执示意（演示值，非仓内文件）",
     "lang": "json",
+    "chapter_file": "chapter-033.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单33-9_ 创建租户回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单34-1: 成员控制器头部与列表动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 11,
+    "extracted_file": "src\\代码清单34-1_ 成员控制器头部与列表动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-2: 成员管理面的八条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单34-2_ 成员管理面的八条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单34-3: 租户缝校验（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单34-3_ 租户缝校验（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/concerns/tenant_guard.rb"
+  },
+  {
+    "title": "代码清单34-4: 成员详情动作与 locate_member 寻址（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单34-4_ 成员详情动作与 locate_member 寻址（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-5: 租户成员模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单34-5_ 租户成员模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/tenant_member.rb"
+  },
+  {
+    "title": "代码清单34-6: 全局用户模型（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单34-6_ 全局用户模型（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/models/sys_user.rb"
+  },
+  {
+    "title": "代码清单34-7: 创建成员动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 130,
+    "extracted_file": "src\\代码清单34-7_ 创建成员动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-8: 邀请成员动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单34-8_ 邀请成员动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-9: 成员状态换算（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单34-9_ 成员状态换算（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/family/dicts.rb"
+  },
+  {
+    "title": "代码清单34-10: 状态切换动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单34-10_ 状态切换动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-11: 更新与删除动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-034.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单34-11_ 更新与删除动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单34-12: 成员管理面七连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单34-12_ 成员管理面七连发（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-13: 创建成员回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-034.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单34-13_ 创建成员回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单35-1: 会话控制器全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 11,
+    "extracted_file": "src\\代码清单35-1_ 会话控制器全文.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/sessions_controller.rb"
+  },
+  {
+    "title": "代码清单35-2: 认证面两条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 50,
+    "extracted_file": "src\\代码清单35-2_ 认证面两条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单35-3: 全局用户模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单35-3_ 全局用户模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/sys_user.rb"
+  },
+  {
+    "title": "代码清单35-4: 凭证核验（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单35-4_ 凭证核验（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-5: 失败登记（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单35-5_ 失败登记（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-6: 登录主流程（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 141,
+    "extracted_file": "src\\代码清单35-6_ 登录主流程（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-7: 登录租户解析与可租户列表（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 159,
+    "extracted_file": "src\\代码清单35-7_ 登录租户解析与可租户列表（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-8: 登录回执组装（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单35-8_ 登录回执组装（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-9: 令牌对落库（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-035.md",
+    "line": 205,
+    "extracted_file": "src\\代码清单35-9_ 令牌对落库（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/auth/login_service.rb"
+  },
+  {
+    "title": "代码清单35-10: 会话面备料与六连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 248,
+    "extracted_file": "src\\代码清单35-10_ 会话面备料与六连发（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-11: 登录回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-035.md",
+    "line": 287,
+    "extracted_file": "src\\代码清单35-11_ 登录回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单36-1: 角色控制器头部与列表动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 11,
+    "extracted_file": "src\\代码清单36-1_ 角色控制器头部与列表动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_roles_controller.rb"
+  },
+  {
+    "title": "代码清单36-2: 授权域与角色域的八条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单36-2_ 授权域与角色域的八条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单36-3: 角色模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单36-3_ 角色模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/sys_role.rb"
+  },
+  {
+    "title": "代码清单36-4: 创建角色动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单36-4_ 创建角色动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_roles_controller.rb"
+  },
+  {
+    "title": "代码清单36-5: 详情、更新与删除角色动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单36-5_ 详情、更新与删除角色动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_roles_controller.rb"
+  },
+  {
+    "title": "代码清单36-6: 角色-菜单授权模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单36-6_ 角色-菜单授权模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/sys_role_menu.rb"
+  },
+  {
+    "title": "代码清单36-7: 角色菜单授权控制器头部与查询动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单36-7_ 角色菜单授权控制器头部与查询动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_role_menus_controller.rb"
+  },
+  {
+    "title": "代码清单36-8: 整批设置与清空角色菜单（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单36-8_ 整批设置与清空角色菜单（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_role_menus_controller.rb"
+  },
+  {
+    "title": "代码清单36-9: 差量替换的私有实现（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 202,
+    "extracted_file": "src\\代码清单36-9_ 差量替换的私有实现（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_role_menus_controller.rb"
+  },
+  {
+    "title": "代码清单36-10: 成员-角色绑定模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 228,
+    "extracted_file": "src\\代码清单36-10_ 成员-角色绑定模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/tenant_member_role.rb"
+  },
+  {
+    "title": "代码清单36-11: 分配角色动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-036.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单36-11_ 分配角色动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_members_controller.rb"
+  },
+  {
+    "title": "代码清单36-12: 权限面八连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单36-12_ 权限面八连发（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-13: 整批设置回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-036.md",
+    "line": 309,
+    "extracted_file": "src\\代码清单36-13_ 整批设置回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单37-1: me 域四条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 11,
+    "extracted_file": "src\\代码清单37-1_ me 域四条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单37-2: me 控制器头部与我的租户列表（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单37-2_ me 控制器头部与我的租户列表（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/me_controller.rb"
+  },
+  {
+    "title": "代码清单37-3: 成员视图装配（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 40,
+    "extracted_file": "src\\代码清单37-3_ 成员视图装配（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/family/member_views.rb"
+  },
+  {
+    "title": "代码清单37-4: 切换当前租户动作（节选）",
+    "lang": "ruby",
     "chapter_file": "chapter-037.md",
     "line": 64,
-    "extracted_file": "src\\代码清单37-2_ JWT头部Header结构.json",
+    "extracted_file": "src\\代码清单37-4_ 切换当前租户动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/me_controller.rb"
+  },
+  {
+    "title": "代码清单37-5: 成员状态写侧换算（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单37-5_ 成员状态写侧换算（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/family/dicts.rb"
+  },
+  {
+    "title": "代码清单37-6: JWT 签发与声明组装（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单37-6_ JWT 签发与声明组装（节选）.rb",
+    "source": "code/saas-identity-platform-rails/lib/auth/jwt_verifier.rb"
+  },
+  {
+    "title": "代码清单37-7: 临时刷新串生成器全文（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单37-7_ 临时刷新串生成器全文（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/family/refresh_tokens.rb"
+  },
+  {
+    "title": "代码清单37-8: 租户应用四条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单37-8_ 租户应用四条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单37-9: 租户应用订阅模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单37-9_ 租户应用订阅模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/tenant_application.rb"
+  },
+  {
+    "title": "代码清单37-10: 订阅控制器头部与列表、订阅动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单37-10_ 订阅控制器头部与列表、订阅动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_applications_controller.rb"
+  },
+  {
+    "title": "代码清单37-11: 更新与移除订阅动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-037.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单37-11_ 更新与移除订阅动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/tenant_applications_controller.rb"
+  },
+  {
+    "title": "代码清单37-12: 切换与订阅八连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-037.md",
+    "line": 234,
+    "extracted_file": "src\\代码清单37-12_ 切换与订阅八连发（本章操作步骤，非仓内文件）.sh",
     "source": null
   },
   {
-    "title": "代码清单37-3: JWT载荷Payload声明",
+    "title": "代码清单37-13: 切换当前租户回执示意（演示值，非仓内文件）",
     "lang": "json",
     "chapter_file": "chapter-037.md",
-    "line": 77,
-    "extracted_file": "src\\代码清单37-3_ JWT载荷Payload声明.json",
+    "line": 273,
+    "extracted_file": "src\\代码清单37-13_ 切换当前租户回执示意（演示值，非仓内文件）.json",
     "source": null
   },
   {
-    "title": "代码清单37-4: 标准Claims完整载荷",
+    "title": "代码清单38-1: 菜单域七条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 11,
+    "extracted_file": "src\\代码清单38-1_ 菜单域七条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单38-2: 菜单模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单38-2_ 菜单模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/sys_menu.rb"
+  },
+  {
+    "title": "代码清单38-3: 菜单控制器头部与列表动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单38-3_ 菜单控制器头部与列表动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/client_menus_controller.rb"
+  },
+  {
+    "title": "代码清单38-4: 创建菜单动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单38-4_ 创建菜单动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/client_menus_controller.rb"
+  },
+  {
+    "title": "代码清单38-5: 菜单类型双向换算（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单38-5_ 菜单类型双向换算（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/family/dicts.rb"
+  },
+  {
+    "title": "代码清单38-6: 详情与更新动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单38-6_ 详情与更新动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/client_menus_controller.rb"
+  },
+  {
+    "title": "代码清单38-7: 移动与排序动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单38-7_ 移动与排序动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/client_menus_controller.rb"
+  },
+  {
+    "title": "代码清单38-8: 删除动作与管理面 DTO（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单38-8_ 删除动作与管理面 DTO（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/client_menus_controller.rb"
+  },
+  {
+    "title": "代码清单38-9: me 控制器的菜单出口（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单38-9_ me 控制器的菜单出口（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/me_controller.rb"
+  },
+  {
+    "title": "代码清单38-10: 有效菜单装配器头部与入口（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单38-10_ 有效菜单装配器头部与入口（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/me/menu_tree.rb"
+  },
+  {
+    "title": "代码清单38-11: 建树与出口节点（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-038.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单38-11_ 建树与出口节点（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/me/menu_tree.rb"
+  },
+  {
+    "title": "代码清单38-12: 菜单与有效授权八连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 292,
+    "extracted_file": "src\\代码清单38-12_ 菜单与有效授权八连发（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-13: 有效菜单回执示意（演示值，非仓内文件）",
     "lang": "json",
-    "chapter_file": "chapter-037.md",
-    "line": 134,
-    "extracted_file": "src\\代码清单37-4_ 标准Claims完整载荷.json",
-    "source": null
-  },
-  {
-    "title": "代码清单37-5: 双令牌刷新接口实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 192,
-    "extracted_file": "src\\代码清单37-5_ 双令牌刷新接口实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-6: JWT生成验证示例脚本",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 251,
-    "extracted_file": "src\\代码清单37-6_ JWT生成验证示例脚本.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-7: 示例脚本运行命令",
-    "lang": "bash",
-    "chapter_file": "chapter-037.md",
-    "line": 342,
-    "extracted_file": "src\\代码清单37-7_ 示例脚本运行命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单37-8: API认证控制器基类",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 370,
-    "extracted_file": "src\\代码清单37-8_ API认证控制器基类.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-9: 登录签发令牌接口",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 443,
-    "extracted_file": "src\\代码清单37-9_ 登录签发令牌接口.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-10: 用户模型密码认证",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 496,
-    "extracted_file": "src\\代码清单37-10_ 用户模型密码认证.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-11: 载荷敏感信息错误示范",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 526,
-    "extracted_file": "src\\代码清单37-11_ 载荷敏感信息错误示范.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-12: 指定算法防切换攻击",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 536,
-    "extracted_file": "src\\代码清单37-12_ 指定算法防切换攻击.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-13: RS256非对称签名示例",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 579,
-    "extracted_file": "src\\代码清单37-13_ RS256非对称签名示例.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单37-14: 明确指定算法验证写法",
-    "lang": "ruby",
-    "chapter_file": "chapter-037.md",
-    "line": 621,
-    "extracted_file": "src\\代码清单37-14_ 明确指定算法验证写法.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-1: OpenAPI接口文档定义",
-    "lang": "yaml",
     "chapter_file": "chapter-038.md",
-    "line": 29,
-    "extracted_file": "src\\代码清单38-1_ OpenAPI接口文档定义.yml",
+    "line": 348,
+    "extracted_file": "src\\代码清单38-13_ 有效菜单回执示意（演示值，非仓内文件）.json",
     "source": null
   },
   {
-    "title": "代码清单38-2: 商品API集成测试",
-    "lang": "ruby",
-    "chapter_file": "chapter-038.md",
-    "line": 365,
-    "extracted_file": "src\\代码清单38-2_ 商品API集成测试.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-3: 登录接口集成测试",
-    "lang": "ruby",
-    "chapter_file": "chapter-038.md",
-    "line": 527,
-    "extracted_file": "src\\代码清单38-3_ 登录接口集成测试.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-4: 运行API测试命令",
-    "lang": "bash",
-    "chapter_file": "chapter-038.md",
-    "line": 632,
-    "extracted_file": "src\\代码清单38-4_ 运行API测试命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单38-5: JWT认证API路由配置",
-    "lang": "ruby",
-    "chapter_file": "chapter-038.md",
-    "line": 647,
-    "extracted_file": "src\\代码清单38-5_ JWT认证API路由配置.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-6: 商品控制器最终实现",
-    "lang": "ruby",
-    "chapter_file": "chapter-038.md",
-    "line": 671,
-    "extracted_file": "src\\代码清单38-6_ 商品控制器最终实现.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-7: Gemfile依赖声明",
-    "lang": "ruby",
-    "chapter_file": "chapter-038.md",
-    "line": 741,
-    "extracted_file": "src\\代码清单38-7_ Gemfile依赖声明.rb",
-    "source": null
-  },
-  {
-    "title": "代码清单38-8: 生成用户模型命令",
-    "lang": "bash",
-    "chapter_file": "chapter-038.md",
-    "line": 750,
-    "extracted_file": "src\\代码清单38-8_ 生成用户模型命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单39-1: Puma生产环境配置",
+    "title": "代码清单39-1: 应用管理面六条路由（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-039.md",
-    "line": 73,
-    "extracted_file": "src\\代码清单39-1_ Puma生产环境配置.rb",
-    "source": null
+    "line": 13,
+    "extracted_file": "src\\代码清单39-1_ 应用管理面六条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
   },
   {
-    "title": "代码清单39-2: Nginx反向代理配置",
-    "lang": "nginx",
+    "title": "代码清单39-2: 公共元数据路由（节选）",
+    "lang": "ruby",
     "chapter_file": "chapter-039.md",
-    "line": 122,
-    "extracted_file": "src\\代码清单39-2_ Nginx反向代理配置.conf",
-    "source": null
+    "line": 25,
+    "extracted_file": "src\\代码清单39-2_ 公共元数据路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
   },
   {
-    "title": "代码清单39-3: systemd服务单元配置",
-    "lang": "ini",
+    "title": "代码清单39-3: OAuth 应用模型全文",
+    "lang": "ruby",
     "chapter_file": "chapter-039.md",
-    "line": 183,
-    "extracted_file": "src\\代码清单39-3_ systemd服务单元配置.ini",
-    "source": null
+    "line": 32,
+    "extracted_file": "src\\代码清单39-3_ OAuth 应用模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/oauth_client.rb"
   },
   {
-    "title": "代码清单39-4: 服务启用启动命令",
-    "lang": "bash",
+    "title": "代码清单39-4: 应用控制器头部与列表动作（节选）",
+    "lang": "ruby",
     "chapter_file": "chapter-039.md",
-    "line": 220,
-    "extracted_file": "src\\代码清单39-4_ 服务启用启动命令.sh",
-    "source": null
+    "line": 53,
+    "extracted_file": "src\\代码清单39-4_ 应用控制器头部与列表动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_clients_controller.rb"
   },
   {
-    "title": "代码清单39-5: 部署前检查脚本",
-    "lang": "bash",
+    "title": "代码清单39-5: 创建应用动作（节选）",
+    "lang": "ruby",
     "chapter_file": "chapter-039.md",
-    "line": 237,
-    "extracted_file": "src\\代码清单39-5_ 部署前检查脚本.sh",
-    "source": null
+    "line": 69,
+    "extracted_file": "src\\代码清单39-5_ 创建应用动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_clients_controller.rb"
   },
   {
-    "title": "代码清单40-1: Job依赖关系配置",
-    "lang": "yaml",
-    "chapter_file": "chapter-040.md",
-    "line": 60,
-    "extracted_file": "src\\代码清单40-1_ Job依赖关系配置.yml",
-    "source": null
-  },
-  {
-    "title": "代码清单40-2: 复用Action安装Ruby",
-    "lang": "yaml",
-    "chapter_file": "chapter-040.md",
-    "line": 88,
-    "extracted_file": "src\\代码清单40-2_ 复用Action安装Ruby.yml",
-    "source": null
-  },
-  {
-    "title": "代码清单40-3: CI流水线完整配置",
-    "lang": "yaml",
-    "chapter_file": "chapter-040.md",
+    "title": "代码清单39-6: 详情与更新动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
     "line": 104,
-    "extracted_file": "src\\代码清单40-3_ CI流水线完整配置.yml",
+    "extracted_file": "src\\代码清单39-6_ 详情与更新动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_clients_controller.rb"
+  },
+  {
+    "title": "代码清单39-7: 停用与删除动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单39-7_ 停用与删除动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_clients_controller.rb"
+  },
+  {
+    "title": "代码清单39-8: 寻址、键单与缺省助手（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单39-8_ 寻址、键单与缺省助手（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/admin_clients_controller.rb"
+  },
+  {
+    "title": "代码清单39-9: 公共元数据控制器全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单39-9_ 公共元数据控制器全文.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/clients_controller.rb"
+  },
+  {
+    "title": "代码清单39-10: OAuth 两条路由（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单39-10_ OAuth 两条路由（节选）.rb",
+    "source": "code/saas-identity-platform-rails/config/routes.rb"
+  },
+  {
+    "title": "代码清单39-11: OAuth 控制器全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单39-11_ OAuth 控制器全文.rb",
+    "source": "code/saas-identity-platform-rails/app/controllers/oauth_controller.rb"
+  },
+  {
+    "title": "代码清单39-12: 授权码签发服务头部与签发动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 247,
+    "extracted_file": "src\\代码清单39-12_ 授权码签发服务头部与签发动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/authorize_service.rb"
+  },
+  {
+    "title": "代码清单39-13: 跳转白名单比对（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-039.md",
+    "line": 294,
+    "extracted_file": "src\\代码清单39-13_ 跳转白名单比对（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/authorize_service.rb"
+  },
+  {
+    "title": "代码清单39-14: 应用注册与授权码八连发（本章操作步骤，非仓内文件）",
+    "lang": "bash",
+    "chapter_file": "chapter-039.md",
+    "line": 320,
+    "extracted_file": "src\\代码清单39-14_ 应用注册与授权码八连发（本章操作步骤，非仓内文件）.sh",
     "source": null
   },
   {
-    "title": "代码清单40-4: 覆盖率报告Rake任务",
+    "title": "代码清单39-15: 创建应用回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-039.md",
+    "line": 365,
+    "extracted_file": "src\\代码清单39-15_ 创建应用回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单39-16: 授权码回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-039.md",
+    "line": 386,
+    "extracted_file": "src\\代码清单39-16_ 授权码回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单40-1: 令牌服务头部与参数五连收（节选）",
     "lang": "ruby",
     "chapter_file": "chapter-040.md",
-    "line": 322,
-    "extracted_file": "src\\代码清单40-4_ 覆盖率报告Rake任务.rb",
-    "source": null
+    "line": 9,
+    "extracted_file": "src\\代码清单40-1_ 令牌服务头部与参数五连收（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
   },
   {
-    "title": "代码清单40-5: 自动部署Job配置",
-    "lang": "yaml",
+    "title": "代码清单40-2: 令牌服务总闸 call（节选）",
+    "lang": "ruby",
     "chapter_file": "chapter-040.md",
-    "line": 417,
-    "extracted_file": "src\\代码清单40-5_ 自动部署Job配置.yml",
-    "source": null
+    "line": 34,
+    "extracted_file": "src\\代码清单40-2_ 令牌服务总闸 call（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
   },
   {
-    "title": "代码清单40-6: 自动部署Shell脚本",
+    "title": "代码清单40-3: 兑换动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单40-3_ 兑换动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-4: 授权码消费与删行（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单40-4_ 授权码消费与删行（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-5: 授权码模型全文",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单40-5_ 授权码模型全文.rb",
+    "source": "code/saas-identity-platform-rails/app/models/oauth_code.rb"
+  },
+  {
+    "title": "代码清单40-6: 刷新轮换动作（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单40-6_ 刷新轮换动作（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-7: 签发与八键回执（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单40-7_ 签发与八键回执（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-8: 令牌对落库（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单40-8_ 令牌对落库（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-9: 寻址缓存、错误工头与异常类（节选）",
+    "lang": "ruby",
+    "chapter_file": "chapter-040.md",
+    "line": 173,
+    "extracted_file": "src\\代码清单40-9_ 寻址缓存、错误工头与异常类（节选）.rb",
+    "source": "code/saas-identity-platform-rails/app/services/oauth/token_service.rb"
+  },
+  {
+    "title": "代码清单40-10: 令牌交换与刷新十连发（本章操作步骤，非仓内文件）",
     "lang": "bash",
     "chapter_file": "chapter-040.md",
-    "line": 445,
-    "extracted_file": "src\\代码清单40-6_ 自动部署Shell脚本.sh",
+    "line": 219,
+    "extracted_file": "src\\代码清单40-10_ 令牌交换与刷新十连发（本章操作步骤，非仓内文件）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-11: 授权码兑换回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-040.md",
+    "line": 269,
+    "extracted_file": "src\\代码清单40-11_ 授权码兑换回执示意（演示值，非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单40-12: 登录对刷新回执示意（演示值，非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-040.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单40-12_ 登录对刷新回执示意（演示值，非仓内文件）.json",
     "source": null
   }
 ]

@@ -1,0 +1,24 @@
+{
+  "acme-web": [
+    {
+      "id": "9c2f4a61-7d3e-4b58-9a0c-1e2f3a4b5c6d",
+      "clientId": "acme-web",
+      "title": "门店工作台",
+      "type": "directory",
+      "sortOrder": 0,
+      "children": [
+        {
+          "id": "4e8b1d72-2a9c-4f36-8d51-7b0e9c3a1f24",
+          "clientId": "acme-web",
+          "parentId": "9c2f4a61-7d3e-4b58-9a0c-1e2f3a4b5c6d",
+          "title": "经营报表",
+          "type": "menu",
+          "path": "/reports",
+          "perms": "report:view",
+          "sortOrder": 0,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

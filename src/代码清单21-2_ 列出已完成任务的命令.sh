@@ -1,1 +1,0 @@
-ruby todo.rb list --done

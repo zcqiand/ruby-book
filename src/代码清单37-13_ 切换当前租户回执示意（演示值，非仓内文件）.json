@@ -1,0 +1,6 @@
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyYzZlOWE0MSIsInRlbmFudF9pZCI6IjdmM2E5YzJlIn0.demo-signature-not-real",
+  "refreshToken": "saas-rt-2c6e9a41-77b3-4f2d-8a15-9c3e0b6d1f44-1780512000000-Xk9mQ2pT8vLwZeR4aFn0Cw7dHj5Sq1Nb",
+  "expiresAt": "2026-10-03T16:40:00.000+08:00",
+  "tenantId": "7f3a9c2e-8b1d-4c6f-9e2a-5d4b3a1f0e8c"
+}

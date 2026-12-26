@@ -1,0 +1,10 @@
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyYzZlOWE0MS03N2IzLTRmMmQtOGExNS05YzNlMGI2ZDFmNDQiLCJ0ZW5hbnRfaWQiOiI3ZjNhOWMyZS04YjFkLTRjNmYtOWUyYS01ZDRiM2ExZjBlOGMifQ.demo-signature-not-real",
+  "refreshToken": "rt_7b2d9f4a-1c6e-4a8b-b3d5-8e0f2c7a9b6d",
+  "tokenType": "Bearer",
+  "expiresIn": 3600,
+  "scope": "",
+  "userId": "2c6e9a41-77b3-4f2d-8a15-9c3e0b6d1f44",
+  "clientId": "acme-web",
+  "tenantId": "7f3a9c2e-8b1d-4c6f-9e2a-5d4b3a1f0e8c"
+}

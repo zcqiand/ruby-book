@@ -1,0 +1,10 @@
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVU0VSLUEiLCJ0eXAiOiJhY2Nlc3MifQ.demo-signature-not-real",
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVU0VSLUEiLCJ0eXAiOiJyZWZyZXNoIn0.demo-refresh-not-real",
+  "user": { "id": "USER-A", "username": "alice", "displayName": "管理员", "roleCode": "admin" },
+  "tenants": [
+    { "tenantId": "TENANT-001", "code": "city-lab", "name": "市住建工程质量检测中心", "roleIds": ["admin"] },
+    { "tenantId": "TENANT-002", "code": "district-lab", "name": "区检测站", "roleIds": ["technician"] },
+    { "tenantId": "TENANT-003", "code": "third-party", "name": "第三方检测实验室", "roleIds": ["viewer"] }
+  ]
+}
